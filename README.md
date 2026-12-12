@@ -4,7 +4,7 @@ Working codes, endings and guides for new and trending Roblox games. Every code 
 
 Full guides with screenshots and videos: [games.resuhive.com](https://newgamescout.com?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=games-resuhive-com)
 
-**290 games** · player counts from Roblox on Nov 25, 2026
+**291 games** · player counts from Roblox on Nov 25, 2026
 
 ## Contents
 
@@ -301,14 +301,15 @@ Sorted by players online right now.
 | 280 | [Tower Heroes](https://newgamescout.com/tower-heroes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=tower-heroes) | 1.1K | 543.1M | **17 working** | [Codes](https://newgamescout.com/tower-heroes/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 281 | [Fix PCs!](https://newgamescout.com/fix-pcs?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=fix-pcs-) | 1.1K | 661.0K | None yet | [Codes](https://newgamescout.com/fix-pcs/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/fix-pcs/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 282 | [Jujutsu Legacy](https://newgamescout.com/jujutsu-legacy?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=jujutsu-legacy) | 1.0K | 30.9M | **13 working** | [Codes](https://newgamescout.com/jujutsu-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 283 | [Shibuya](https://newgamescout.com/shibuya?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=shibuya) | 660 | 7.6M | **4 working** | [Codes](https://newgamescout.com/shibuya/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/shibuya/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 284 | [Anime Zero](https://newgamescout.com/anime-zero?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-zero) | 559 | 60.9M | **39 working** | [Codes](https://newgamescout.com/anime-zero/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/anime-zero/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 285 | [Kaizen](https://newgamescout.com/kaizen?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=kaizen) | 469 | 34.6M | **7 working** | [Codes](https://newgamescout.com/kaizen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 286 | [Project Mirror Labyrinth](https://newgamescout.com/project-mirror-labyrinth?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=project-mirror-labyrinth) | 400 | 15.6M | **3 working** | [Codes](https://newgamescout.com/project-mirror-labyrinth/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 287 | [Rogue Demon](https://newgamescout.com/rogue-demon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=rogue-demon) | 379 | 619.4M | **1 working** | [Codes](https://newgamescout.com/rogue-demon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 288 | [Kaiju Paradise](https://newgamescout.com/kaiju-paradise?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=kaiju-paradise) | 299 | 308.2M | **1 working** | [Codes](https://newgamescout.com/kaiju-paradise/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 289 | [Drone Defense 2](https://newgamescout.com/drone-defense-2?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=drone-defense-2) | 259 | 2.8M | **3 working** | [Codes](https://newgamescout.com/drone-defense-2/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 290 | [Last Call](https://newgamescout.com/last-call?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=last-call) | 71 | 1.6M | None yet | [Codes](https://newgamescout.com/last-call/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/last-call/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 283 | [Anime Expeditions](https://newgamescout.com/anime-expeditions?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-expeditions) | 663 | 821.0M | **3 working** | [Codes](https://newgamescout.com/anime-expeditions/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 284 | [Shibuya](https://newgamescout.com/shibuya?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=shibuya) | 660 | 7.6M | **4 working** | [Codes](https://newgamescout.com/shibuya/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/shibuya/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 285 | [Anime Zero](https://newgamescout.com/anime-zero?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-zero) | 559 | 60.9M | **39 working** | [Codes](https://newgamescout.com/anime-zero/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/anime-zero/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 286 | [Kaizen](https://newgamescout.com/kaizen?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=kaizen) | 469 | 34.6M | **7 working** | [Codes](https://newgamescout.com/kaizen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 287 | [Project Mirror Labyrinth](https://newgamescout.com/project-mirror-labyrinth?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=project-mirror-labyrinth) | 400 | 15.6M | **3 working** | [Codes](https://newgamescout.com/project-mirror-labyrinth/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 288 | [Rogue Demon](https://newgamescout.com/rogue-demon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=rogue-demon) | 379 | 619.4M | **1 working** | [Codes](https://newgamescout.com/rogue-demon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 289 | [Kaiju Paradise](https://newgamescout.com/kaiju-paradise?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=kaiju-paradise) | 299 | 308.2M | **1 working** | [Codes](https://newgamescout.com/kaiju-paradise/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 290 | [Drone Defense 2](https://newgamescout.com/drone-defense-2?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=drone-defense-2) | 259 | 2.8M | **3 working** | [Codes](https://newgamescout.com/drone-defense-2/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 291 | [Last Call](https://newgamescout.com/last-call?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=last-call) | 71 | 1.6M | None yet | [Codes](https://newgamescout.com/last-call/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/last-call/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 
 ## Working codes
 
@@ -3384,6 +3385,16 @@ Checked Dec 10, 2026 · [How to redeem and expired codes](https://newgamescout.c
 | `Cursed` | 10 Technique Spins (Listed active by Roblox Den and Pocket Tactics (read Dec 10, 2026). Not redeemed by us in game.) |
 | `Just This Once` | 10 Technique Spins (Listed active by Roblox Den and Pocket Tactics (read Dec 10, 2026). Not redeemed by us in game.) |
 | `SkillIssue` | 3 Technique Spins (Listed active by Roblox Den, Pocket Tactics and PCGamesN (read Dec 10, 2026). Not redeemed by us in game.) |
+
+### Anime Expeditions codes
+
+Checked Dec 12, 2026 · [How to redeem and expired codes](https://newgamescout.com/anime-expeditions/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+
+| Code | Reward |
+| --- | --- |
+| `happyhalloween` | 750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks (Listed active by Roblox Den and PCGamesN (read Dec 12, 2026). Not redeemed by us in game.) |
+| `levelzero` | 100 Trait Crystals and 2,500 Gems (Listed active by Roblox Den and PCGamesN (read Dec 12, 2026). Not redeemed by us in game.) |
+| `sevengardens` | 50 Trait Crystals (Listed active by Roblox Den and PCGamesN (read Dec 12, 2026). Not redeemed by us in game.) |
 
 ### Shibuya codes
 
