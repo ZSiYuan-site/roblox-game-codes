@@ -478,7 +478,7 @@ Checked Dec 6, 2026 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Fisch codes
 
-Checked Dec 6, 2026 · [How to redeem and expired codes](https://newgamescout.com/fisch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 14, 2026 · [How to redeem and expired codes](https://newgamescout.com/fisch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -751,7 +751,7 @@ Checked Dec 2, 2026 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Sol's RNG codes
 
-Checked Dec 13, 2026 · [How to redeem and expired codes](https://newgamescout.com/sols-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 14, 2026 · [How to redeem and expired codes](https://newgamescout.com/sols-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1003,7 +1003,7 @@ Checked Dec 11, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Build an AI codes
 
-Checked Dec 13, 2026 · [How to redeem and expired codes](https://newgamescout.com/build-an-ai/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 14, 2026 · [How to redeem and expired codes](https://newgamescout.com/build-an-ai/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -1263,7 +1263,7 @@ Checked Nov 24, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Do Not Stop codes
 
-Checked Dec 13, 2026 · [How to redeem and expired codes](https://newgamescout.com/do-not-stop/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 14, 2026 · [How to redeem and expired codes](https://newgamescout.com/do-not-stop/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2478,7 +2478,7 @@ Checked Nov 20, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### 30 Floors Up codes
 
-Checked Dec 10, 2026 · [How to redeem and expired codes](https://newgamescout.com/30-floors-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 14, 2026 · [How to redeem and expired codes](https://newgamescout.com/30-floors-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -3437,7 +3437,7 @@ Checked Dec 12, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Shibuya codes
 
-Checked Dec 10, 2026 · [How to redeem and expired codes](https://newgamescout.com/shibuya/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 14, 2026 · [How to redeem and expired codes](https://newgamescout.com/shibuya/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
