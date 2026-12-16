@@ -90,7 +90,7 @@ Sorted by players online right now.
 | 69 | [Blade Ball](https://newgamescout.com/blade-ball?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=blade-ball) | 23.7K | 6.5B | **16 working** | [Codes](https://newgamescout.com/blade-ball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 70 | [+1 Spider Arm](https://newgamescout.com/plus-1-spider-arm?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=-1-spider-arm) | 23.5K | 24.6M | **6 working** | [Codes](https://newgamescout.com/plus-1-spider-arm/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/plus-1-spider-arm/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 71 | [Command An Army](https://newgamescout.com/command-an-army?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=command-an-army) | 23.5K | 94.7M | **8 working** | [Codes](https://newgamescout.com/command-an-army/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/command-an-army/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 72 | [The Forge](https://newgamescout.com/the-forge?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=the-forge) | 23.3K | 1.1B | **2 working** | [Codes](https://newgamescout.com/the-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 72 | [The Forge](https://newgamescout.com/the-forge?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=the-forge) | 23.3K | 1.1B | **4 working** | [Codes](https://newgamescout.com/the-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 73 | [Voxel Wars](https://newgamescout.com/voxel-wars?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=voxel-wars) | 23.2K | 3.3M | None yet | [Codes](https://newgamescout.com/voxel-wars/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/voxel-wars/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 74 | [Vox Seas](https://newgamescout.com/vox-seas?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=vox-seas) | 23.1K | 36.7M | **5 working** | [Codes](https://newgamescout.com/vox-seas/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 75 | [Steal an Anime Pack](https://newgamescout.com/steal-an-anime-pack?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=steal-an-anime-pack) | 22.4K | 17.3M | **11 working** | [Codes](https://newgamescout.com/steal-an-anime-pack/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -1100,12 +1100,14 @@ Checked Dec 6, 2026 · [How to redeem and expired codes](https://newgamescout.co
 
 ### The Forge codes
 
-Checked Nov 23, 2026 · [How to redeem and expired codes](https://newgamescout.com/the-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 16, 2026 · [How to redeem and expired codes](https://newgamescout.com/the-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
-| `SORRYFORBUGS!!!` | 10 Race Rerolls (Listed active by Roblox Den (Nov 20, 2026) and The Forge code roundups (Nov 2026). We haven't redeemed it ourselves.) |
-| `AIDASAYSSORRY` | 10 Rerolls (Listed active by Roblox Den (Nov 20, 2026) and Battle4Play (Nov 2026). We haven't redeemed it ourselves.) |
+| `34BBH65F` | 10 Rerolls and 5 Mastery Scrolls (Listed active by Roblox Den (checked Dec 16, 2026) and Beebom (Dec 4, 2026). We haven't redeemed it ourselves.) |
+| `MASTERY` | 10 Rerolls (Listed active by Roblox Den (Dec 16, 2026) and Beebom (Dec 4, 2026, which says 15 Rerolls). We haven't redeemed it ourselves.) |
+| `FORGEANNIVERSARY` | 20 Rerolls, 15 Weapon Molds, 15 Armor Molds and 5 Golem Snacks (Listed active by Roblox Den (Dec 16, 2026) and Beebom (Dec 4, 2026, which says 15 Rerolls). We haven't redeemed it ourselves.) |
+| `HOTFIXDUNGEONS` | 15 Rerolls (Beebom lists it working (Dec 4, 2026); Roblox Den marks it Check (Dec 16, 2026). We haven't redeemed it ourselves.) |
 
 ### Voxel Wars codes
 
