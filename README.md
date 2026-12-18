@@ -38,7 +38,7 @@ Sorted by players online right now.
 | 17 | [Forsaken](https://newgamescout.com/forsaken?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=forsaken) | 82.3K | 6.0B | None yet | [Codes](https://newgamescout.com/forsaken/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 18 | [Dress To Impress](https://newgamescout.com/dress-to-impress?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dress-to-impress) | 73.5K | 11.3B | **29 working** | [Codes](https://newgamescout.com/dress-to-impress/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/dress-to-impress/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 19 | [Fish It!](https://newgamescout.com/fish-it?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=fish-it-) | 71.9K | 4.8B | **3 working** | [Codes](https://newgamescout.com/fish-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/fish-it/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 20 | [Practical Basketball](https://newgamescout.com/practical-basketball?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=practical-basketball) | 69.1K | 157.2M | None yet | [Codes](https://newgamescout.com/practical-basketball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 20 | [Practical Basketball](https://newgamescout.com/practical-basketball?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=practical-basketball) | 69.1K | 157.2M | **3 working** | [Codes](https://newgamescout.com/practical-basketball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 21 | [Hyper Realistic Ragdoll](https://newgamescout.com/hyper-realistic-ragdoll?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=hyper-realistic-ragdoll) | 65.1K | 24.4M | None yet | [Codes](https://newgamescout.com/hyper-realistic-ragdoll/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 22 | [Violence District](https://newgamescout.com/violence-district?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=violence-district) | 62.8K | 1.7B | None yet | [Codes](https://newgamescout.com/violence-district/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 23 | [Bloody Ragdoll Physics](https://newgamescout.com/bloody-ragdoll-physics?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=bloody-ragdoll-physics) | 59.1K | 22.3M | None yet | [Codes](https://newgamescout.com/bloody-ragdoll-physics/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -359,7 +359,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Blox Fruits codes
 
-Checked Dec 17, 2026 · [How to redeem and expired codes](https://newgamescout.com/blox-fruits/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 18, 2026 · [How to redeem and expired codes](https://newgamescout.com/blox-fruits/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -547,9 +547,13 @@ Checked Dec 6, 2026 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Practical Basketball codes
 
-Checked Dec 17, 2026 · [How to redeem and expired codes](https://newgamescout.com/practical-basketball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 18, 2026 · [How to redeem and expired codes](https://newgamescout.com/practical-basketball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
-No working codes yet. The page above lists where we looked.
+| Code | Reward |
+| --- | --- |
+| `500KMEMBERS` | 5,000 Coins, 25 Tickets, 2x Badge EXP for 5 games and a Scheme banner (Promoted to active on Dec 18, 2026: RBX Scoop (Dec 14) and Radio Times (Dec) both list it working. We haven't redeemed it ourselves.) |
+| `100M` | 10,000 Coins, 50 Tickets and 2x Coins for 3 games (Promoted to active on Dec 18, 2026: RBX Scoop (Dec 14) and Radio Times (Dec) both list it working. We haven't redeemed it ourselves.) |
+| `QUICKUPDATE` | 15,000 Coins (Promoted to active on Dec 18, 2026: PCGamesN and Pocket Tactics (both Dec 8) and Roblox Den (Dec 10) list it active. We haven't redeemed it ourselves.) |
 
 ### Hyper Realistic Ragdoll codes
 
@@ -710,7 +714,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Evade codes
 
-Checked Dec 11, 2026 · [How to redeem and expired codes](https://newgamescout.com/evade/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 18, 2026 · [How to redeem and expired codes](https://newgamescout.com/evade/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
