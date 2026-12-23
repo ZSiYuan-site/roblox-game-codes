@@ -1734,7 +1734,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Technical Ragdoll MMA codes
 
-Checked Nov 19, 2026 · [How to redeem and expired codes](https://newgamescout.com/technical-ragdoll-mma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Dec 23, 2026 · [How to redeem and expired codes](https://newgamescout.com/technical-ragdoll-mma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
