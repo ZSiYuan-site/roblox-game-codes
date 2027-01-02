@@ -30,7 +30,7 @@ Sorted by players online right now.
 | 9 | [99 Nights in the Forest](https://newgamescout.com/99-nights-in-the-forest?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=99-nights-in-the-forest) | 193.4K | 31.3B | **3 working** | [Codes](https://newgamescout.com/99-nights-in-the-forest/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/99-nights-in-the-forest/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) · [Badges](https://newgamescout.com/99-nights-in-the-forest/badges?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=badges) |
 | 10 | [RIVALS](https://newgamescout.com/rivals?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=rivals) | 180.3K | 20.2B | **7 working** | [Codes](https://newgamescout.com/rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/rivals/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 11 | [Calamity](https://newgamescout.com/calamity?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=calamity) | 179.0K | 25.6M | None yet | [Codes](https://newgamescout.com/calamity/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/calamity/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 12 | [Fisch](https://newgamescout.com/fisch?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=fisch) | 164.8K | 5.5B | **7 working** | [Codes](https://newgamescout.com/fisch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/fisch/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 12 | [Fisch](https://newgamescout.com/fisch?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=fisch) | 164.8K | 5.5B | **6 working** | [Codes](https://newgamescout.com/fisch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/fisch/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 13 | [Thrift Off](https://newgamescout.com/thrift-off?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=thrift-off) | 157.8K | 78.4M | None yet | [Codes](https://newgamescout.com/thrift-off/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/thrift-off/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 14 | [Steal a Brainrot](https://newgamescout.com/steal-a-brainrot?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=steal-a-brainrot) | 123.3K | 75.1B | None yet | [Codes](https://newgamescout.com/steal-a-brainrot/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 15 | [Dandy's World](https://newgamescout.com/dandys-world?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dandy-s-world) | 114.6K | 8.5B | **3 working** | [Codes](https://newgamescout.com/dandys-world/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/dandys-world/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
@@ -40,7 +40,7 @@ Sorted by players online right now.
 | 19 | [Murderers VS Sheriffs](https://newgamescout.com/murderers-vs-sheriffs?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=murderers-vs-sheriffs) | 96.1K | 2.3B | **4 working** | [Codes](https://newgamescout.com/murderers-vs-sheriffs/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 20 | [Fish It!](https://newgamescout.com/fish-it?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=fish-it-) | 96.0K | 4.9B | **6 working** | [Codes](https://newgamescout.com/fish-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/fish-it/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 21 | [Volleyball Legends](https://newgamescout.com/volleyball-legends?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=volleyball-legends) | 95.6K | 4.4B | **4 working** | [Codes](https://newgamescout.com/volleyball-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/volleyball-legends/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 22 | [Snipe For Animals](https://newgamescout.com/snipe-for-animals?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=snipe-for-animals) | 93.0K | 364.8M | **3 working** | [Codes](https://newgamescout.com/snipe-for-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 22 | [Snipe For Animals](https://newgamescout.com/snipe-for-animals?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=snipe-for-animals) | 93.0K | 364.8M | **4 working** | [Codes](https://newgamescout.com/snipe-for-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 23 | [Steal an Anime Pack](https://newgamescout.com/steal-an-anime-pack?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=steal-an-anime-pack) | 88.0K | 82.6M | **23 working** | [Codes](https://newgamescout.com/steal-an-anime-pack/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 24 | [Pet Simulator 99](https://newgamescout.com/pet-simulator-99?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=pet-simulator-99) | 80.5K | 2.8B | None yet | [Codes](https://newgamescout.com/pet-simulator-99/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 25 | [Practical Basketball](https://newgamescout.com/practical-basketball?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=practical-basketball) | 64.9K | 241.1M | **4 working** | [Codes](https://newgamescout.com/practical-basketball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -52,7 +52,7 @@ Sorted by players online right now.
 | 31 | [Don't Trust Your Friends](https://newgamescout.com/dont-trust-your-friends?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=don-t-trust-your-friends) | 57.6K | 46.0M | **5 working** | [Codes](https://newgamescout.com/dont-trust-your-friends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 32 | [Violence District](https://newgamescout.com/violence-district?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=violence-district) | 54.3K | 1.9B | None yet | [Codes](https://newgamescout.com/violence-district/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 33 | [Dress To Impress](https://newgamescout.com/dress-to-impress?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dress-to-impress) | 54.3K | 11.6B | **28 working** | [Codes](https://newgamescout.com/dress-to-impress/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/dress-to-impress/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 34 | [Anime Adventures](https://newgamescout.com/anime-adventures?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-adventures) | 52.8K | 2.8B | **9 working** | [Codes](https://newgamescout.com/anime-adventures/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/anime-adventures/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 34 | [Anime Adventures](https://newgamescout.com/anime-adventures?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-adventures) | 52.8K | 2.8B | **10 working** | [Codes](https://newgamescout.com/anime-adventures/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/anime-adventures/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 35 | [Throw An Egg Into Space](https://newgamescout.com/throw-an-egg-into-space?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=throw-an-egg-into-space) | 49.3K | 185.2M | **2 working** | [Codes](https://newgamescout.com/throw-an-egg-into-space/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 36 | [Sneaky Thief](https://newgamescout.com/sneaky-thief?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sneaky-thief) | 47.9K | 34.6M | None yet | [Codes](https://newgamescout.com/sneaky-thief/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/sneaky-thief/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 37 | [LifeTogether RP](https://newgamescout.com/lifetogether-rp?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=lifetogether-rp) | 46.7K | 4.3B | **9 working** | [Codes](https://newgamescout.com/lifetogether-rp/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/lifetogether-rp/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
@@ -60,7 +60,7 @@ Sorted by players online right now.
 | 39 | [Fling Things and People](https://newgamescout.com/fling-things-and-people?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=fling-things-and-people) | 44.6K | 3.9B | None yet | [Codes](https://newgamescout.com/fling-things-and-people/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 40 | [Ragdoll Soccer](https://newgamescout.com/ragdoll-soccer?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ragdoll-soccer) | 40.3K | 278.9M | **4 working** | [Codes](https://newgamescout.com/ragdoll-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ragdoll-soccer/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 41 | [Voxel Wars](https://newgamescout.com/voxel-wars?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=voxel-wars) | 40.1K | 120.0M | **7 working** | [Codes](https://newgamescout.com/voxel-wars/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/voxel-wars/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 42 | [Velo](https://newgamescout.com/velo?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=velo) | 36.3K | 8.7M | **4 working** | [Codes](https://newgamescout.com/velo/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/velo/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 42 | [Velo](https://newgamescout.com/velo?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=velo) | 36.3K | 8.7M | **6 working** | [Codes](https://newgamescout.com/velo/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/velo/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 43 | [My Avatar!](https://newgamescout.com/my-avatar?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=my-avatar-) | 34.0K | 601.3M | None yet | [Codes](https://newgamescout.com/my-avatar/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 44 | [Sol's RNG](https://newgamescout.com/sols-rng?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sol-s-rng) | 34.0K | 2.4B | **5 working** | [Codes](https://newgamescout.com/sols-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/sols-rng/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 45 | [BedWars](https://newgamescout.com/bedwars?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=bedwars) | 33.4K | 11.9B | None yet | [Codes](https://newgamescout.com/bedwars/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -69,7 +69,7 @@ Sorted by players online right now.
 | 48 | [Illegal Soccer](https://newgamescout.com/illegal-soccer?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=illegal-soccer) | 31.4K | 487.0M | **2 working** | [Codes](https://newgamescout.com/illegal-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 49 | [Dead Rails](https://newgamescout.com/dead-rails?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dead-rails) | 30.7K | 6.8B | None yet | [Codes](https://newgamescout.com/dead-rails/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 50 | [Ragdoll Research](https://newgamescout.com/ragdoll-research?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ragdoll-research) | 30.4K | 2.1M | None yet | [Codes](https://newgamescout.com/ragdoll-research/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ragdoll-research/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 51 | [BlockSpin](https://newgamescout.com/blockspin?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=blockspin) | 29.6K | 1.4B | **2 working** | [Codes](https://newgamescout.com/blockspin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/blockspin/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 51 | [BlockSpin](https://newgamescout.com/blockspin?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=blockspin) | 29.6K | 1.4B | **1 working** | [Codes](https://newgamescout.com/blockspin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/blockspin/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 52 | [13 Days to Escape](https://newgamescout.com/13-days-to-escape?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=13-days-to-escape) | 27.7K | 121.2M | None yet | [Codes](https://newgamescout.com/13-days-to-escape/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 53 | [Driving Empire](https://newgamescout.com/driving-empire?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=driving-empire) | 27.4K | 3.6B | **6 working** | [Codes](https://newgamescout.com/driving-empire/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 54 | [Patrol Sim](https://newgamescout.com/patrol-sim?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=patrol-sim) | 27.0K | 66.6M | None yet | [Codes](https://newgamescout.com/patrol-sim/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/patrol-sim/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
@@ -100,13 +100,13 @@ Sorted by players online right now.
 | 79 | [Turbo Soccer](https://newgamescout.com/turbo-soccer?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=turbo-soccer) | 13.3K | 386.8M | **1 working** | [Codes](https://newgamescout.com/turbo-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 80 | [Criminal Simulator](https://newgamescout.com/criminal-simulator?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=criminal-simulator) | 12.9K | 88.6M | **6 working** | [Codes](https://newgamescout.com/criminal-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 81 | [Shinobi Origins](https://newgamescout.com/shinobi-origins?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=shinobi-origins) | 12.8K | 23.0M | **6 working** | [Codes](https://newgamescout.com/shinobi-origins/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/shinobi-origins/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 82 | [Ninja Civilization](https://newgamescout.com/ninja-civilization?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ninja-civilization) | 12.4K | 8.3M | **7 working** | [Codes](https://newgamescout.com/ninja-civilization/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ninja-civilization/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 82 | [Ninja Civilization](https://newgamescout.com/ninja-civilization?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ninja-civilization) | 12.4K | 8.3M | **9 working** | [Codes](https://newgamescout.com/ninja-civilization/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ninja-civilization/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 83 | [Anime Crusaders X](https://newgamescout.com/anime-crusaders-x?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-crusaders-x) | 11.8K | 220.8M | **11 working** | [Codes](https://newgamescout.com/anime-crusaders-x/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/anime-crusaders-x/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 84 | [El Silbón](https://newgamescout.com/el-silbon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=el-silb-n) | 11.7K | 7.9M | None yet | [Codes](https://newgamescout.com/el-silbon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/el-silbon/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 85 | [Grimwilds](https://newgamescout.com/grimwilds?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=grimwilds) | 11.5K | 13.0M | **5 working** | [Codes](https://newgamescout.com/grimwilds/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/grimwilds/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 86 | [Build A Boat For Treasure](https://newgamescout.com/build-a-boat-for-treasure?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=build-a-boat-for-treasure) | 11.4K | 5.3B | **2 working** | [Codes](https://newgamescout.com/build-a-boat-for-treasure/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 87 | [Ascendia Online](https://newgamescout.com/ascendia-online?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ascendia-online) | 11.3K | 5.6M | **18 working** | [Codes](https://newgamescout.com/ascendia-online/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ascendia-online/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 88 | [untitled boxing game](https://newgamescout.com/untitled-boxing-game?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=untitled-boxing-game) | 11.2K | 1.6B | **11 working** | [Codes](https://newgamescout.com/untitled-boxing-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 87 | [Ascendia Online](https://newgamescout.com/ascendia-online?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ascendia-online) | 11.3K | 5.6M | **14 working** | [Codes](https://newgamescout.com/ascendia-online/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ascendia-online/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 88 | [untitled boxing game](https://newgamescout.com/untitled-boxing-game?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=untitled-boxing-game) | 11.2K | 1.6B | **12 working** | [Codes](https://newgamescout.com/untitled-boxing-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 89 | [DOORS](https://newgamescout.com/doors?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=doors) | 11.2K | 8.1B | **18 working** | [Codes](https://newgamescout.com/doors/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 90 | [+1 Speed Keyboard Escape](https://newgamescout.com/plus-1-speed-keyboard-escape?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=-1-speed-keyboard-escape) | 11.2K | 6.9B | None yet | [Codes](https://newgamescout.com/plus-1-speed-keyboard-escape/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 91 | [The Forge](https://newgamescout.com/the-forge?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=the-forge) | 10.6K | 1.1B | **2 working** | [Codes](https://newgamescout.com/the-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -129,7 +129,7 @@ Sorted by players online right now.
 | 108 | [Rooster Rivals](https://newgamescout.com/rooster-rivals?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=rooster-rivals) | 7.5K | 3.9M | **14 working** | [Codes](https://newgamescout.com/rooster-rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/rooster-rivals/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 109 | [Roll Knights to Fight](https://newgamescout.com/roll-knights-to-fight?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=roll-knights-to-fight) | 7.3K | 8.3M | **3 working** | [Codes](https://newgamescout.com/roll-knights-to-fight/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/roll-knights-to-fight/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 110 | [Pumpkin Playground](https://newgamescout.com/pumpkin-playground?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=pumpkin-playground) | 7.3K | 44.1M | **2 working** | [Codes](https://newgamescout.com/pumpkin-playground/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 111 | [Build an Engine](https://newgamescout.com/build-an-engine?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=build-an-engine) | 7.1K | 6.7M | **3 working** | [Codes](https://newgamescout.com/build-an-engine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/build-an-engine/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 111 | [Build an Engine](https://newgamescout.com/build-an-engine?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=build-an-engine) | 7.1K | 6.7M | **2 working** | [Codes](https://newgamescout.com/build-an-engine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/build-an-engine/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 112 | [Greenville](https://newgamescout.com/greenville?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=greenville) | 7.1K | 1.5B | **1 working** | [Codes](https://newgamescout.com/greenville/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 113 | [Murder Duels](https://newgamescout.com/murder-duels?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=murder-duels) | 6.9K | 379.3M | **1 working** | [Codes](https://newgamescout.com/murder-duels/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 114 | [Ghost Driver](https://newgamescout.com/ghost-driver?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ghost-driver) | 6.8K | 171.5M | **7 working** | [Codes](https://newgamescout.com/ghost-driver/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ghost-driver/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
@@ -140,8 +140,8 @@ Sorted by players online right now.
 | 119 | [Realistic Ragdoll MMA](https://newgamescout.com/realistic-ragdoll-mma?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=realistic-ragdoll-mma) | 6.2K | 97.2M | **10 working** | [Codes](https://newgamescout.com/realistic-ragdoll-mma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 120 | [Space Civilization Game](https://newgamescout.com/space-civilization?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=space-civilization-game) | 6.2K | 2.6M | **5 working** | [Codes](https://newgamescout.com/space-civilization/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/space-civilization/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 121 | [Dragon Adventures](https://newgamescout.com/dragon-adventures?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dragon-adventures) | 6.2K | 1.8B | **5 working** | [Codes](https://newgamescout.com/dragon-adventures/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 122 | [Ability Craft](https://newgamescout.com/ability-craft?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ability-craft) | 6.1K | 41.2M | **1 working** | [Codes](https://newgamescout.com/ability-craft/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ability-craft/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 123 | [Doomsday Defense](https://newgamescout.com/doomsday-defense?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=doomsday-defense) | 6.1K | 3.1M | **8 working** | [Codes](https://newgamescout.com/doomsday-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/doomsday-defense/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 122 | [Ability Craft](https://newgamescout.com/ability-craft?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ability-craft) | 6.1K | 41.2M | None yet | [Codes](https://newgamescout.com/ability-craft/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ability-craft/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 123 | [Doomsday Defense](https://newgamescout.com/doomsday-defense?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=doomsday-defense) | 6.1K | 3.1M | None yet | [Codes](https://newgamescout.com/doomsday-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/doomsday-defense/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 124 | [Fish for Secret Animals](https://newgamescout.com/fish-for-secret-animals?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=fish-for-secret-animals) | 6.0K | 50.8M | **20 working** | [Codes](https://newgamescout.com/fish-for-secret-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 125 | [Basketball Legends](https://newgamescout.com/basketball-legends?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=basketball-legends) | 5.8K | 797.4M | **8 working** | [Codes](https://newgamescout.com/basketball-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 126 | [100 Miles Down the River](https://newgamescout.com/100-miles-down-the-river?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=100-miles-down-the-river) | 5.7K | 93.9M | **4 working** | [Codes](https://newgamescout.com/100-miles-down-the-river/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/100-miles-down-the-river/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) · [Badges](https://newgamescout.com/100-miles-down-the-river/badges?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=badges) |
@@ -159,12 +159,12 @@ Sorted by players online right now.
 | 138 | [Anime Card Clash](https://newgamescout.com/anime-card-clash?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-card-clash) | 4.8K | 563.3M | **23 working** | [Codes](https://newgamescout.com/anime-card-clash/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 139 | [Dont Swim](https://newgamescout.com/dont-swim?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dont-swim) | 4.7K | 88.5M | None yet | [Codes](https://newgamescout.com/dont-swim/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/dont-swim/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 140 | [Mini War](https://newgamescout.com/mini-war?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=mini-war) | 4.6K | 389.0M | **1 working** | [Codes](https://newgamescout.com/mini-war/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 141 | [Asylum Life](https://newgamescout.com/asylum-life?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=asylum-life) | 4.5K | 327.9M | **2 working** | [Codes](https://newgamescout.com/asylum-life/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 141 | [Asylum Life](https://newgamescout.com/asylum-life?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=asylum-life) | 4.5K | 327.9M | **1 working** | [Codes](https://newgamescout.com/asylum-life/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 142 | [Gakuran](https://newgamescout.com/gakuran?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=gakuran) | 4.5K | 304.3M | **15 working** | [Codes](https://newgamescout.com/gakuran/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 143 | [Rebirth Champions: Ultimate](https://newgamescout.com/rebirth-champions-ultimate?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=rebirth-champions-ultimate) | 4.5K | 263.3M | **8 working** | [Codes](https://newgamescout.com/rebirth-champions-ultimate/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 144 | [Ball Knowledge](https://newgamescout.com/ball-knowledge?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ball-knowledge) | 4.5K | 16.1M | None yet | [Codes](https://newgamescout.com/ball-knowledge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ball-knowledge/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 145 | [Ragdoll Destruction Playground](https://newgamescout.com/ragdoll-destruction-playground?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ragdoll-destruction-playground) | 4.3K | 543.3K | None yet | [Codes](https://newgamescout.com/ragdoll-destruction-playground/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/ragdoll-destruction-playground/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 146 | [SUPES](https://newgamescout.com/supes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=supes) | 4.2K | 4.0M | **2 working** | [Codes](https://newgamescout.com/supes/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/supes/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 146 | [SUPES](https://newgamescout.com/supes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=supes) | 4.2K | 4.0M | None yet | [Codes](https://newgamescout.com/supes/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/supes/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 147 | [Garden Tower Defense](https://newgamescout.com/garden-tower-defense?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=garden-tower-defense) | 4.1K | 865.1M | **15 working** | [Codes](https://newgamescout.com/garden-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 148 | [Revolver Arena](https://newgamescout.com/revolver-arena?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=revolver-arena) | 3.9K | 25.9M | None yet | [Codes](https://newgamescout.com/revolver-arena/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/revolver-arena/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 149 | [War Tycoon](https://newgamescout.com/war-tycoon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=war-tycoon) | 3.8K | 1.2B | **3 working** | [Codes](https://newgamescout.com/war-tycoon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -187,10 +187,10 @@ Sorted by players online right now.
 | 166 | [Sweep The Moon](https://newgamescout.com/sweep-the-moon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sweep-the-moon) | 2.9K | 31.2M | None yet | [Codes](https://newgamescout.com/sweep-the-moon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 167 | [Depth Incremental](https://newgamescout.com/depth-incremental?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=depth-incremental) | 2.9K | 28.9M | **1 working** | [Codes](https://newgamescout.com/depth-incremental/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 168 | [Project Slayers 2](https://newgamescout.com/project-slayers-2?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=project-slayers-2) | 2.8K | 174.7M | **12 working** | [Codes](https://newgamescout.com/project-slayers-2/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 169 | [Collect All Pets](https://newgamescout.com/collect-all-pets?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=collect-all-pets) | 2.8K | 213.4M | **47 working** | [Codes](https://newgamescout.com/collect-all-pets/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 169 | [Collect All Pets](https://newgamescout.com/collect-all-pets?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=collect-all-pets) | 2.8K | 213.4M | **46 working** | [Codes](https://newgamescout.com/collect-all-pets/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 170 | [SQUARE UP](https://newgamescout.com/square-up?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=square-up) | 2.8K | 13.8M | **3 working** | [Codes](https://newgamescout.com/square-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/square-up/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 171 | [Dragon Arena](https://newgamescout.com/dragon-arena?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dragon-arena) | 2.8K | 19.9M | **3 working** | [Codes](https://newgamescout.com/dragon-arena/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 172 | [Be a Basketball Manager](https://newgamescout.com/be-a-basketball-manager?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=be-a-basketball-manager) | 2.8K | 1.7M | **4 working** | [Codes](https://newgamescout.com/be-a-basketball-manager/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 172 | [Be a Basketball Manager](https://newgamescout.com/be-a-basketball-manager?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=be-a-basketball-manager) | 2.8K | 1.7M | **1 working** | [Codes](https://newgamescout.com/be-a-basketball-manager/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 173 | [Do Not Stop](https://newgamescout.com/do-not-stop?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=do-not-stop) | 2.7K | 99.1M | **8 working** | [Codes](https://newgamescout.com/do-not-stop/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/do-not-stop/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 174 | [Decorate Me!](https://newgamescout.com/decorate-me?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=decorate-me-) | 2.7K | 16.7M | None yet | [Codes](https://newgamescout.com/decorate-me/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/decorate-me/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 175 | [Run a Restaurant](https://newgamescout.com/run-a-restaurant?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=run-a-restaurant) | 2.6K | 145.8M | **2 working** | [Codes](https://newgamescout.com/run-a-restaurant/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -209,10 +209,10 @@ Sorted by players online right now.
 | 188 | [Tap Simulator REBORN](https://newgamescout.com/tap-simulator-reborn?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=tap-simulator-reborn) | 2.2K | 90.2M | **8 working** | [Codes](https://newgamescout.com/tap-simulator-reborn/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 189 | [30 Floors Up](https://newgamescout.com/30-floors-up?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=30-floors-up) | 2.1K | 6.2M | None yet | [Codes](https://newgamescout.com/30-floors-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/30-floors-up/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 190 | [Ragdoll Experiment](https://newgamescout.com/ragdoll-experiment?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ragdoll-experiment) | 2.1K | 17.8M | — | — |
-| 191 | [Defeat Anime RNG](https://newgamescout.com/defeat-anime-rng?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=defeat-anime-rng) | 2.1K | 21.6M | **27 working** | [Codes](https://newgamescout.com/defeat-anime-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 191 | [Defeat Anime RNG](https://newgamescout.com/defeat-anime-rng?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=defeat-anime-rng) | 2.1K | 21.6M | **25 working** | [Codes](https://newgamescout.com/defeat-anime-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 192 | [Sorcerer Tower Defense](https://newgamescout.com/sorcerer-tower-defense?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sorcerer-tower-defense) | 2.1K | 221.4M | **7 working** | [Codes](https://newgamescout.com/sorcerer-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 193 | [Taxi Boss](https://newgamescout.com/taxi-boss?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=taxi-boss) | 2.1K | 918.3M | **4 working** | [Codes](https://newgamescout.com/taxi-boss/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 194 | [TR Legacy](https://newgamescout.com/tr-legacy?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=tr-legacy) | 2.1K | 82.7M | **6 working** | [Codes](https://newgamescout.com/tr-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 194 | [TR Legacy](https://newgamescout.com/tr-legacy?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=tr-legacy) | 2.1K | 82.7M | **7 working** | [Codes](https://newgamescout.com/tr-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 195 | [Noob Incremental](https://newgamescout.com/noob-incremental?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=noob-incremental) | 2.1K | 64.4M | **29 working** | [Codes](https://newgamescout.com/noob-incremental/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 196 | [Summon A Pet Army](https://newgamescout.com/summon-a-pet-army?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=summon-a-pet-army) | 2.0K | 17.8M | None yet | [Codes](https://newgamescout.com/summon-a-pet-army/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/summon-a-pet-army/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 197 | [+1 Venom Evolution](https://newgamescout.com/plus-1-venom-evolution?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=-1-venom-evolution) | 1.9K | 98.3M | None yet | [Codes](https://newgamescout.com/plus-1-venom-evolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -224,38 +224,38 @@ Sorted by players online right now.
 | 203 | [Teleport Duels](https://newgamescout.com/teleport-duels?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=teleport-duels) | 1.7K | 14.8M | None yet | [Codes](https://newgamescout.com/teleport-duels/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/teleport-duels/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 204 | [Vox Seas](https://newgamescout.com/vox-seas?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=vox-seas) | 1.7K | 55.3M | **5 working** | [Codes](https://newgamescout.com/vox-seas/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 205 | [Peroxide](https://newgamescout.com/peroxide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=peroxide) | 1.7K | 432.7M | **7 working** | [Codes](https://newgamescout.com/peroxide/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 206 | [Sakura Stand](https://newgamescout.com/sakura-stand?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sakura-stand) | 1.7K | 332.7M | **8 working** | [Codes](https://newgamescout.com/sakura-stand/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 206 | [Sakura Stand](https://newgamescout.com/sakura-stand?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sakura-stand) | 1.7K | 332.7M | **9 working** | [Codes](https://newgamescout.com/sakura-stand/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 207 | [Evermore High](https://newgamescout.com/evermore-high?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=evermore-high) | 1.6K | 40.4M | **4 working** | [Codes](https://newgamescout.com/evermore-high/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/evermore-high/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 208 | [Tiny Skies](https://newgamescout.com/tiny-skies?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=tiny-skies) | 1.6K | 24.2M | **1 working** | [Codes](https://newgamescout.com/tiny-skies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/tiny-skies/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 209 | [Dogma](https://newgamescout.com/dogma?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dogma) | 1.6K | 5.0M | None yet | [Codes](https://newgamescout.com/dogma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/dogma/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 210 | [Survive a Million Villains](https://newgamescout.com/survive-a-million-villains?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=survive-a-million-villains) | 1.5K | 2.6M | **5 working** | [Codes](https://newgamescout.com/survive-a-million-villains/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/survive-a-million-villains/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 210 | [Survive a Million Villains](https://newgamescout.com/survive-a-million-villains?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=survive-a-million-villains) | 1.5K | 2.6M | None yet | [Codes](https://newgamescout.com/survive-a-million-villains/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/survive-a-million-villains/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 211 | [Southwest Florida](https://newgamescout.com/southwest-florida?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=southwest-florida) | 1.5K | 791.1M | **2 working** | [Codes](https://newgamescout.com/southwest-florida/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 212 | [The Kawaii Experience](https://newgamescout.com/the-kawaii-experience?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=the-kawaii-experience) | 1.5K | 5.6M | None yet | [Codes](https://newgamescout.com/the-kawaii-experience/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/the-kawaii-experience/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 213 | [Spin and Hide](https://newgamescout.com/spin-and-hide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=spin-and-hide) | 1.5K | 5.9M | None yet | [Codes](https://newgamescout.com/spin-and-hide/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/spin-and-hide/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 214 | [Deep Fishing](https://newgamescout.com/deep-fishing?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=deep-fishing) | 1.5K | 40.5M | **41 working** | [Codes](https://newgamescout.com/deep-fishing/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 215 | [GloryBound](https://newgamescout.com/glorybound?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=glorybound) | 1.5K | 69.9M | **9 working** | [Codes](https://newgamescout.com/glorybound/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 216 | [Ishin](https://newgamescout.com/ishin?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ishin) | 1.5K | 11.4M | **12 working** | [Codes](https://newgamescout.com/ishin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 215 | [GloryBound](https://newgamescout.com/glorybound?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=glorybound) | 1.5K | 69.9M | **10 working** | [Codes](https://newgamescout.com/glorybound/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 216 | [Ishin](https://newgamescout.com/ishin?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=ishin) | 1.5K | 11.4M | **13 working** | [Codes](https://newgamescout.com/ishin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 217 | [Baseball Duels](https://newgamescout.com/baseball-duels?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=baseball-duels) | 1.5K | 3.4M | None yet | [Codes](https://newgamescout.com/baseball-duels/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 218 | [Wing It!](https://newgamescout.com/wing-it?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=wing-it-) | 1.5K | 4.1M | None yet | [Codes](https://newgamescout.com/wing-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/wing-it/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 219 | [Jujutsu Farm](https://newgamescout.com/jujutsu-farm?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=jujutsu-farm) | 1.4K | 14.1M | **11 working** | [Codes](https://newgamescout.com/jujutsu-farm/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 220 | [Break and Steal an Egg](https://newgamescout.com/break-and-steal-an-egg?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=break-and-steal-an-egg) | 1.4K | 528.6M | None yet | [Codes](https://newgamescout.com/break-and-steal-an-egg/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 221 | [Pixel Z](https://newgamescout.com/pixel-z?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=pixel-z) | 1.4K | 16.4M | **9 working** | [Codes](https://newgamescout.com/pixel-z/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/pixel-z/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 221 | [Pixel Z](https://newgamescout.com/pixel-z?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=pixel-z) | 1.4K | 16.4M | **10 working** | [Codes](https://newgamescout.com/pixel-z/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/pixel-z/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 222 | [Clover Retribution](https://newgamescout.com/clover-retribution?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=clover-retribution) | 1.4K | 81.5M | **11 working** | [Codes](https://newgamescout.com/clover-retribution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 223 | [A Bizarre Run](https://newgamescout.com/a-bizarre-run?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=a-bizarre-run) | 1.3K | 97.4M | **9 working** | [Codes](https://newgamescout.com/a-bizarre-run/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 224 | [Be a Soccer Legend](https://newgamescout.com/be-a-soccer-legend?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=be-a-soccer-legend) | 1.3K | 40.2M | **4 working** | [Codes](https://newgamescout.com/be-a-soccer-legend/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 223 | [A Bizarre Run](https://newgamescout.com/a-bizarre-run?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=a-bizarre-run) | 1.3K | 97.4M | **7 working** | [Codes](https://newgamescout.com/a-bizarre-run/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 224 | [Be a Soccer Legend](https://newgamescout.com/be-a-soccer-legend?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=be-a-soccer-legend) | 1.3K | 40.2M | **1 working** | [Codes](https://newgamescout.com/be-a-soccer-legend/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 225 | [Pokemon Brick Bronze Rebirth](https://newgamescout.com/pokemon-brick-bronze-rebirth?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=pokemon-brick-bronze-rebirth) | 1.3K | 924.8K | **17 working** | [Codes](https://newgamescout.com/pokemon-brick-bronze-rebirth/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/pokemon-brick-bronze-rebirth/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 226 | [Parkour Fighting Game](https://newgamescout.com/parkour-fighting-game?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=parkour-fighting-game) | 1.2K | 9.8M | **5 working** | [Codes](https://newgamescout.com/parkour-fighting-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/parkour-fighting-game/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 226 | [Parkour Fighting Game](https://newgamescout.com/parkour-fighting-game?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=parkour-fighting-game) | 1.2K | 9.8M | None yet | [Codes](https://newgamescout.com/parkour-fighting-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/parkour-fighting-game/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 227 | [Adventure Time RPG](https://newgamescout.com/adventure-time-rpg?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=adventure-time-rpg) | 1.1K | 26.7M | **2 working** | [Codes](https://newgamescout.com/adventure-time-rpg/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 228 | [Throw a Friend for Monsters](https://newgamescout.com/throw-a-friend-for-monsters?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=throw-a-friend-for-monsters) | 1.1K | 29.2M | **33 working** | [Codes](https://newgamescout.com/throw-a-friend-for-monsters/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
-| 229 | [Magic School RP](https://newgamescout.com/magic-school-rp?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=magic-school-rp) | 1.1K | 3.3M | **5 working** | [Codes](https://newgamescout.com/magic-school-rp/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/magic-school-rp/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 230 | [All Star Tower Defense](https://newgamescout.com/all-star-tower-defense?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=all-star-tower-defense) | 1.1K | 8.0B | **33 working** | [Codes](https://newgamescout.com/all-star-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 229 | [Magic School RP](https://newgamescout.com/magic-school-rp?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=magic-school-rp) | 1.1K | 3.3M | None yet | [Codes](https://newgamescout.com/magic-school-rp/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/magic-school-rp/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 230 | [All Star Tower Defense](https://newgamescout.com/all-star-tower-defense?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=all-star-tower-defense) | 1.1K | 8.0B | **26 working** | [Codes](https://newgamescout.com/all-star-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 231 | [Malam Bersama Kaka](https://newgamescout.com/malam-bersama-kaka?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=malam-bersama-kaka) | 1.0K | 21.8M | None yet | [Codes](https://newgamescout.com/malam-bersama-kaka/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/malam-bersama-kaka/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 232 | [Make a Cartoon](https://newgamescout.com/make-a-cartoon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=make-a-cartoon) | 995 | 16.9M | None yet | [Codes](https://newgamescout.com/make-a-cartoon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/make-a-cartoon/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 233 | [Survive a Million Monkeys](https://newgamescout.com/survive-a-million-monkeys?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=survive-a-million-monkeys) | 953 | 78.3M | **8 working** | [Codes](https://newgamescout.com/survive-a-million-monkeys/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 234 | [Drink the Ocean](https://newgamescout.com/drink-the-ocean?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=drink-the-ocean) | 947 | 7.7M | **5 working** | [Codes](https://newgamescout.com/drink-the-ocean/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [All endings](https://newgamescout.com/drink-the-ocean/endings?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=all-endings) · [Guide](https://newgamescout.com/drink-the-ocean/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) · [Badges](https://newgamescout.com/drink-the-ocean/badges?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=badges) |
-| 235 | [Rogue Demon](https://newgamescout.com/rogue-demon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=rogue-demon) | 931 | 621.5M | **4 working** | [Codes](https://newgamescout.com/rogue-demon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 235 | [Rogue Demon](https://newgamescout.com/rogue-demon?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=rogue-demon) | 931 | 621.5M | **3 working** | [Codes](https://newgamescout.com/rogue-demon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 236 | [Sandworm Playground](https://newgamescout.com/sandworm-playground?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sandworm-playground) | 922 | 39.9M | None yet | [Codes](https://newgamescout.com/sandworm-playground/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/sandworm-playground/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) · [Badges](https://newgamescout.com/sandworm-playground/badges?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=badges) |
-| 237 | [Throw Food For Baddies](https://newgamescout.com/throw-food-for-baddies?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=throw-food-for-baddies) | 919 | 8.2M | **6 working** | [Codes](https://newgamescout.com/throw-food-for-baddies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 237 | [Throw Food For Baddies](https://newgamescout.com/throw-food-for-baddies?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=throw-food-for-baddies) | 919 | 8.2M | **7 working** | [Codes](https://newgamescout.com/throw-food-for-baddies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 238 | [Cambria](https://newgamescout.com/cambria?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=cambria) | 910 | 7.4M | — | — |
 | 239 | [Build A Racetrack](https://newgamescout.com/build-a-racetrack?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=build-a-racetrack) | 907 | 35.9M | None yet | [Codes](https://newgamescout.com/build-a-racetrack/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 240 | [Primal Pursuit](https://newgamescout.com/primal-pursuit?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=primal-pursuit) | 900 | 132.6M | **12 working** | [Codes](https://newgamescout.com/primal-pursuit/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -269,7 +269,7 @@ Sorted by players online right now.
 | 248 | [Moto Empire](https://newgamescout.com/moto-empire?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=moto-empire) | 684 | 26.5M | **4 working** | [Codes](https://newgamescout.com/moto-empire/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 249 | [SF BIKE](https://newgamescout.com/sf-bike?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=sf-bike) | 676 | 25.5M | None yet | [Codes](https://newgamescout.com/sf-bike/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/sf-bike/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 250 | [The Ditch Hotel](https://newgamescout.com/the-ditch-hotel?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=the-ditch-hotel) | 658 | 32.8M | **2 working** | [Codes](https://newgamescout.com/the-ditch-hotel/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/the-ditch-hotel/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 251 | [Kaizen](https://newgamescout.com/kaizen?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=kaizen) | 655 | 35.2M | **8 working** | [Codes](https://newgamescout.com/kaizen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 251 | [Kaizen](https://newgamescout.com/kaizen?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=kaizen) | 655 | 35.2M | **7 working** | [Codes](https://newgamescout.com/kaizen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 252 | [Anime Dice](https://newgamescout.com/anime-dice?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-dice) | 648 | 188.4M | **24 working** | [Codes](https://newgamescout.com/anime-dice/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/anime-dice/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 253 | [Wake Up An Animal](https://newgamescout.com/wake-up-an-animal?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=wake-up-an-animal) | 622 | 18.8M | **2 working** | [Codes](https://newgamescout.com/wake-up-an-animal/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 254 | [Raise The Biggest Family](https://newgamescout.com/raise-the-biggest-family?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=raise-the-biggest-family) | 595 | 45.6M | **3 working** | [Codes](https://newgamescout.com/raise-the-biggest-family/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/raise-the-biggest-family/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
@@ -299,7 +299,7 @@ Sorted by players online right now.
 | 278 | [Dig to Empty the Desert](https://newgamescout.com/dig-to-empty-the-desert?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=dig-to-empty-the-desert) | 329 | 3.2M | None yet | [Codes](https://newgamescout.com/dig-to-empty-the-desert/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/dig-to-empty-the-desert/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 279 | [Net a Fish!](https://newgamescout.com/net-a-fish?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=net-a-fish-) | 323 | 33.6M | **19 working** | [Codes](https://newgamescout.com/net-a-fish/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 280 | [Destroy a Tank](https://newgamescout.com/destroy-a-tank?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=destroy-a-tank) | 294 | 3.7M | None yet | [Codes](https://newgamescout.com/destroy-a-tank/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/destroy-a-tank/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 281 | [Project Mirror Labyrinth](https://newgamescout.com/project-mirror-labyrinth?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=project-mirror-labyrinth) | 288 | 16.4M | **18 working** | [Codes](https://newgamescout.com/project-mirror-labyrinth/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 281 | [Project Mirror Labyrinth](https://newgamescout.com/project-mirror-labyrinth?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=project-mirror-labyrinth) | 288 | 16.4M | **19 working** | [Codes](https://newgamescout.com/project-mirror-labyrinth/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 282 | [Shoot Arrows For Animals!](https://newgamescout.com/shoot-arrows-for-animals?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=shoot-arrows-for-animals-) | 279 | 39.9M | **10 working** | [Codes](https://newgamescout.com/shoot-arrows-for-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/shoot-arrows-for-animals/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 283 | [Hijack A Plane](https://newgamescout.com/hijack-a-plane?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=hijack-a-plane) | 279 | 6.2M | None yet | [Codes](https://newgamescout.com/hijack-a-plane/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/hijack-a-plane/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) · [Badges](https://newgamescout.com/hijack-a-plane/badges?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=badges) |
 | 284 | [Make The Stronger Anime](https://newgamescout.com/make-the-stronger-anime?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=make-the-stronger-anime) | 273 | 2.7M | None yet | [Codes](https://newgamescout.com/make-the-stronger-anime/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/make-the-stronger-anime/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
@@ -329,7 +329,7 @@ Sorted by players online right now.
 | 308 | [Detect and Steal an Egg](https://newgamescout.com/detect-and-steal-an-egg?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=detect-and-steal-an-egg) | 102 | 12.5M | None yet | [Codes](https://newgamescout.com/detect-and-steal-an-egg/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/detect-and-steal-an-egg/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 309 | [My Cookie Store](https://newgamescout.com/my-cookie-store?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=my-cookie-store) | 93 | 6.5M | None yet | [Codes](https://newgamescout.com/my-cookie-store/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/my-cookie-store/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 310 | [Conquer the Galaxy](https://newgamescout.com/conquer-the-galaxy?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=conquer-the-galaxy) | 84 | 3.9M | None yet | [Codes](https://newgamescout.com/conquer-the-galaxy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/conquer-the-galaxy/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 311 | [Overflow](https://newgamescout.com/overflow?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=overflow) | 83 | 1.6M | **5 working** | [Codes](https://newgamescout.com/overflow/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/overflow/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
+| 311 | [Overflow](https://newgamescout.com/overflow?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=overflow) | 83 | 1.6M | **4 working** | [Codes](https://newgamescout.com/overflow/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/overflow/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 312 | [The Great Build](https://newgamescout.com/the-great-build?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=the-great-build) | 68 | 38.1M | None yet | [Codes](https://newgamescout.com/the-great-build/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/the-great-build/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) · [Badges](https://newgamescout.com/the-great-build/badges?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=badges) |
 | 313 | [WRECKED](https://newgamescout.com/wrecked?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=wrecked) | 65 | 15.9M | None yet | [Codes](https://newgamescout.com/wrecked/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/wrecked/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 314 | [Catch A Pet And Ride It](https://newgamescout.com/catch-a-pet-and-ride-it?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=catch-a-pet-and-ride-it) | 53 | 6.2M | **4 working** | [Codes](https://newgamescout.com/catch-a-pet-and-ride-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -343,7 +343,7 @@ Sorted by players online right now.
 | 322 | [Break To Steal A Chicken](https://newgamescout.com/break-to-steal-a-chicken?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=break-to-steal-a-chicken) | 20 | 5.3M | **29 working** | [Codes](https://newgamescout.com/break-to-steal-a-chicken/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/break-to-steal-a-chicken/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 323 | [Last Call](https://newgamescout.com/last-call?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=last-call) | 13 | 2.3M | None yet | [Codes](https://newgamescout.com/last-call/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/last-call/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 324 | [Villain City: Destroy Everything](https://newgamescout.com/villain-city-destroy-everything?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=villain-city-destroy-everything) | 10 | 1.3M | None yet | [Codes](https://newgamescout.com/villain-city-destroy-everything/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/villain-city-destroy-everything/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
-| 325 | [Anime Expeditions](https://newgamescout.com/anime-expeditions?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-expeditions) | 8 | 822.2M | **5 working** | [Codes](https://newgamescout.com/anime-expeditions/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
+| 325 | [Anime Expeditions](https://newgamescout.com/anime-expeditions?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=anime-expeditions) | 8 | 822.2M | **8 working** | [Codes](https://newgamescout.com/anime-expeditions/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
 | 326 | [Cast a Magnet](https://newgamescout.com/cast-a-magnet?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=cast-a-magnet) | 4 | 4.5M | **1 working** | [Codes](https://newgamescout.com/cast-a-magnet/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/cast-a-magnet/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 327 | [Shibuya](https://newgamescout.com/shibuya?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=shibuya) | 2 | 8.1M | **7 working** | [Codes](https://newgamescout.com/shibuya/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) · [Guide](https://newgamescout.com/shibuya/guide?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=guide) |
 | 328 | [Pull a Dino](https://newgamescout.com/pull-a-dino?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=pull-a-dino) | 1 | 6.7M | **10 working** | [Codes](https://newgamescout.com/pull-a-dino/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=codes) |
@@ -354,7 +354,7 @@ Codes are case-sensitive. Copy them exactly, including spaces.
 
 ### Anime Pixel Legends codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-pixel-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-pixel-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -365,7 +365,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Blox Fruits codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/blox-fruits/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/blox-fruits/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -408,19 +408,19 @@ No working codes yet. The page above lists where we looked.
 
 ### Murder Mystery 2 codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/murder-mystery-2/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/murder-mystery-2/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Adopt Me! codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/adopt-me/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/adopt-me/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Bee Swarm Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/bee-swarm-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/bee-swarm-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -437,7 +437,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### 99 Nights in the Forest codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/99-nights-in-the-forest/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/99-nights-in-the-forest/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -447,7 +447,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### RIVALS codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -467,33 +467,32 @@ No working codes yet. The page above lists where we looked.
 
 ### Fisch codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/fisch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/fisch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
 | `Happy2027` | 1 Titles (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 1, 2027). We haven't redeemed it ourselves.) |
 | `ImSoGreen` | the Spectral Nevermoor Skin (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `ImSoRed` | the Fire Nevermoor Skin (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `MerryChristmas` | 500 Peppermints, the Santa Companion Skin for Him, 15 Northstar Bait, 30 Gingerbread Grub, 30 Mistletoe Cluster, 30 Candy Cane Cluster, and the 🎅 Title (Listed active by Roblox Den and Beebom (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `Chess` | x1 Chess Table Furniture (Listed active by Roblox Den, PocketTactics and Beebom (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `MerryFischmas3` | 250 Peppermints, 15 Northstar Bait, 25 Gingerbread Grub, 25 Mistletoe Cluster, 25 Candy Cane Cluster, and the ⛄ Title (Listed active by Roblox Den, PocketTactics, Beebom and PocketGamer (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `CARBON` | Carbon bobber (Listed active by the Official Fisch Wiki (no expiry), Beebom and GamesRadar (as CARBON). We haven't redeemed it ourselves.) |
 
 ### Thrift Off codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/thrift-off/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/thrift-off/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Steal a Brainrot codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-a-brainrot/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-a-brainrot/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Dandy's World codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/dandys-world/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/dandys-world/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -503,7 +502,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Jujutsu Shenanigans codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-shenanigans/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-shenanigans/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -523,7 +522,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Murderers VS Sheriffs codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/murderers-vs-sheriffs/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/murderers-vs-sheriffs/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -534,7 +533,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Fish It! codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/fish-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/fish-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -547,28 +546,29 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Volleyball Legends codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/volleyball-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/volleyball-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
-| `NEW_YEAR_SLOT` | Rewards not confirmed (Listed active by Roblox Den and Bloxodes (read Jan 1, 2027). We haven't redeemed it ourselves.) |
+| `DEMOCHI` | 1 Yen (Listed active by Roblox Den and Bloxodes (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `DAILY_RETURNS` | 5 Lucky Style Spins (Listed active by Roblox Den and Bloxodes (read Dec 29, 2026). We haven't redeemed it ourselves.) |
 | `ENCHO_IS_BACK` | 5 Lucky Style Spins (Listed active by Roblox Den and Bloxodes (read Dec 29, 2026). We haven't redeemed it ourselves.) |
 | `BYE_2026` | 5 Lucky Ability Spins (Listed active by Roblox Den and Bloxodes (read Dec 29, 2026). We haven't redeemed it ourselves.) |
 
 ### Snipe For Animals codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/snipe-for-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/snipe-for-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `NEWYEAR` | the Mystery Egg (Listed active by Roblox Den and Beebom (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `TIMELESS` | Money (Listed active by Roblox Den and Beebom (read Jan 1, 2027). We haven't redeemed it ourselves.) |
 | `GOLDENWEEK` | 2x Money (5 Minutes) (Listed active by Roblox Den and PocketGamer (read Dec 28, 2026). We haven't redeemed it ourselves.) |
 | `CANDYCANES` | 2x Training (5 Minutes) (Listed active by Roblox Den and PocketGamer (read Dec 28, 2026). We haven't redeemed it ourselves.) |
 
 ### Steal an Anime Pack codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-an-anime-pack/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-an-anime-pack/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -598,13 +598,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Pet Simulator 99 codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/pet-simulator-99/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/pet-simulator-99/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Practical Basketball codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/practical-basketball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/practical-basketball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -621,7 +621,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Evade codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/evade/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/evade/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -630,7 +630,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Grow a Garden codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/grow-a-garden/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/grow-a-garden/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -669,7 +669,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Dress To Impress codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/dress-to-impress/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/dress-to-impress/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -704,10 +704,11 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Anime Adventures codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-adventures/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-adventures/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `DUNGEONREWORK` | 2,000 Gems and 25 Star Remnants (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `CHRISTMAS26` | 2,000 Gems and 25 Star Remnants (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `SORRY4SHUTDOWN` | Free Gems, Star Remnants, and Holiday Stars (Listed active by Roblox Den, Bloxodes, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `NIGHTMAREARENA` | Free Gems, Star Remnants, and Holiday Stars (Listed active by Roblox Den, Bloxodes, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
@@ -720,7 +721,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Throw An Egg Into Space codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-an-egg-into-space/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-an-egg-into-space/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -729,7 +730,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Sneaky Thief codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/sneaky-thief/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/sneaky-thief/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -751,7 +752,7 @@ Checked Nov 23, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### DONT SPLASH codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/dont-splash/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/dont-splash/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -763,7 +764,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Ragdoll Soccer codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ragdoll-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ragdoll-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -774,7 +775,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Voxel Wars codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/voxel-wars/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/voxel-wars/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -788,10 +789,12 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Velo codes
 
-Checked Dec 29, 2026 · [How to redeem and expired codes](https://newgamescout.com/velo/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/velo/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `NEWUNLIMITED` | 1,000 coins (Listed by Game Rant and BloxArchive, checked Jan 2, 2027. Not yet redeemed by us.) |
+| `UPDATE` | 1,000 coins (Listed by Game Rant and BloxArchive, checked Jan 2, 2027. Not yet redeemed by us.) |
 | `20KCCU` | 2,000 coins (Redeemed by us in game on Dec 29, 2026: +2000 coins.) |
 | `10KCCU` | 1,250 coins (Redeemed by us in game on Dec 29, 2026: +1250 coins.) |
 | `1MVISITS` | 1,000 coins (Redeemed by us in game on Dec 29, 2026: +1000 coins.) |
@@ -799,13 +802,13 @@ Checked Dec 29, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### My Avatar! codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/my-avatar/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/my-avatar/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Sol's RNG codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/sols-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/sols-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -823,7 +826,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Huss Valley codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/huss-valley/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/huss-valley/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -840,7 +843,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Toilet Tower Defense codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/toilet-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/toilet-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -851,7 +854,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Illegal Soccer codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/illegal-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/illegal-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -872,11 +875,10 @@ No working codes yet. The page above lists where we looked.
 
 ### BlockSpin codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/blockspin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/blockspin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
-| `6GZ19D` | 500 Cash (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 1, 2027). We haven't redeemed it ourselves.) |
 | `W7C28D` | 500 Cash (new players only, one per account) (Printed in the developer's own Roblox description and listed by Roblox Den, Game.guide, UrGameTips, Timesaver and GGRecon.) |
 
 ### 13 Days to Escape codes
@@ -887,7 +889,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Driving Empire codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/driving-empire/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/driving-empire/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -900,19 +902,19 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Patrol Sim codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/patrol-sim/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/patrol-sim/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Dubai RP codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/dubai-rp/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/dubai-rp/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Attack on Titan Revolution codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/attack-on-titan-revolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/attack-on-titan-revolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -921,7 +923,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Drag Drive Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/drag-drive-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/drag-drive-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -944,7 +946,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Squid Game X codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/squid-game-x/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/squid-game-x/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1004,7 +1006,7 @@ No working codes yet. The page above lists where we looked.
 
 ### NFL Universe Football codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/nfl-universe-football/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/nfl-universe-football/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1049,19 +1051,19 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Half Punch codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/half-punch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/half-punch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Tower Defense Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-defense-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-defense-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Baddies codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/baddies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/baddies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1070,13 +1072,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Tame a CatBoy codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tame-a-catboy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tame-a-catboy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Build an AI codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-an-ai/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-an-ai/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1090,7 +1092,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Blade Ball codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/blade-ball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/blade-ball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1114,7 +1116,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### STAND OUT codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/stand-out/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/stand-out/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1130,13 +1132,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### RoChess codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/rochess/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/rochess/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### MALAM SAMA OPAH codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/malam-sama-opah/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/malam-sama-opah/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1148,7 +1150,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Stack A Butter Squishy codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/stack-a-butter-squishy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/stack-a-butter-squishy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1166,7 +1168,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Blue Lock: Rivals codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/blue-lock-rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/blue-lock-rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1179,19 +1181,19 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Tower of Hell codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-of-hell/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-of-hell/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Realistic Street Soccer codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/realistic-street-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/realistic-street-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### 100 Days at Sea codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/100-days-at-sea/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/100-days-at-sea/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1200,7 +1202,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Build an Army codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-an-army/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-an-army/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1208,7 +1210,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Turbo Soccer codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/turbo-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/turbo-soccer/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1216,7 +1218,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Criminal Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/criminal-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/criminal-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1229,7 +1231,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Shinobi Origins codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/shinobi-origins/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/shinobi-origins/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1242,10 +1244,12 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ninja Civilization codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ninja-civilization/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ninja-civilization/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `NEWYEAR` | Free rewards (Listed active by PCGamesN and PocketTactics (read Jan 2, 2027). We haven't redeemed it ourselves.) |
+| `SHUTDOWN8` | Free rewards (Listed active by PCGamesN and PocketTactics (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `SHUTDOWN7` | Free rewards (Listed active by PCGamesN and PocketTactics (read Dec 30, 2026). We haven't redeemed it ourselves.) |
 | `SHUTDOWN6` | Free rewards (Listed active by PCGamesN and PocketTactics (read Dec 30, 2026). We haven't redeemed it ourselves.) |
 | `5MVISITS` | Free rewards (Listed active by PCGamesN and PocketTactics (read Dec 30, 2026). We haven't redeemed it ourselves.) |
@@ -1280,7 +1284,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Grimwilds codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/grimwilds/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/grimwilds/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1292,7 +1296,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Build A Boat For Treasure codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-a-boat-for-treasure/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-a-boat-for-treasure/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1301,7 +1305,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ascendia Online codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ascendia-online/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ascendia-online/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1318,18 +1322,15 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 | `WhoDecidedThat` | 2 Blessing Spins (Listed active by Roblox Den, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `Wrath` | 3 Blessing Spins (Listed active by Roblox Den, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `FADE` | 3x drop rate for 1 hour (Listed active by Roblox Den, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `IBYISGOATED` | 5 Race Spins, 5 Lineage Spins, and 2 Blessing Spins (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `ANUBISFIX` | 5 Lineage Spins, 5 Race Spins and 1 Blessing Spin (likely, Roblox Den) (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `KANESRIGHTABTDATDOE` | 15 Lineage Spins, 3 Blessing Spins and 30 Race Spins (likely, Roblox Den) (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `SmallDelay` | 3x drop rate (likely, Roblox Den) (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `SubscribeToiaMiLb` | 40 Race Spins (likely, Roblox Den) (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 
 ### untitled boxing game codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/untitled-boxing-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/untitled-boxing-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `gilgameshreborn` | 3 Spins (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `eagle` | 5 Lucky Spins (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 28, 2026). We haven't redeemed it ourselves.) |
 | `ubgmas` | 7 Lucky Spins (untradeable) (Listed active by Roblox Den, PocketTactics and Beebom (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `jollysome` | 15 Spins (Listed active by Roblox Den, PocketTactics and Beebom (read Dec 25, 2026). We haven't redeemed it ourselves.) |
@@ -1344,7 +1345,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### DOORS codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/doors/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/doors/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1369,13 +1370,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### +1 Speed Keyboard Escape codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/plus-1-speed-keyboard-escape/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/plus-1-speed-keyboard-escape/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### The Forge codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/the-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/the-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1384,7 +1385,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Azure Latch codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/azure-latch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/azure-latch/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1403,13 +1404,13 @@ No working codes yet. The page above lists where we looked.
 
 ### Deagle Arena codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/deagle-arena/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/deagle-arena/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Kaiju Alpha codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/kaiju-alpha/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/kaiju-alpha/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1418,7 +1419,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Jailbreak codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/jailbreak/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/jailbreak/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1435,7 +1436,7 @@ No working codes yet. The page above lists where we looked.
 
 ### BloxNG codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/bloxng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/bloxng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1444,19 +1445,19 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### A Dusty Trip codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/a-dusty-trip/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/a-dusty-trip/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### PINKIE PROMISE codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/pinkie-promise/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/pinkie-promise/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Anime Reborn codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-reborn/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-reborn/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1480,7 +1481,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### King Legacy codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/king-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/king-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1507,7 +1508,7 @@ No working codes yet. The page above lists where we looked.
 
 ### BoneBox Engine codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/bonebox-engine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/bonebox-engine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1525,7 +1526,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ride Storm codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ride-storm/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ride-storm/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1544,13 +1545,13 @@ No working codes yet. The page above lists where we looked.
 
 ### Untitled Symbiote Suit Game codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/untitled-symbiote-suit-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/untitled-symbiote-suit-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Rooster Rivals codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/rooster-rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/rooster-rivals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1571,7 +1572,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Roll Knights to Fight codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/roll-knights-to-fight/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/roll-knights-to-fight/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1581,7 +1582,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Pumpkin Playground codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/pumpkin-playground/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/pumpkin-playground/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1590,17 +1591,16 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Build an Engine codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-an-engine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-an-engine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
 | `5MVISITS` | 30 Minutes Time Skip (Listed active by Roblox Den and Beebom (read Dec 31, 2026). We haven't redeemed it ourselves.) |
 | `HAPPYHOLIDAYS` | 2x Coins (30 Minutes) (Listed active by Roblox Den and Beebom (read Dec 31, 2026). We haven't redeemed it ourselves.) |
-| `500KVISITS` | 2x coins for 30 minutes |
 
 ### Greenville codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/greenville/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/greenville/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1608,7 +1608,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Murder Duels codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/murder-duels/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/murder-duels/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1616,7 +1616,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ghost Driver codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ghost-driver/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ghost-driver/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1642,7 +1642,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Car Driving Indonesia codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/car-driving-indonesia/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/car-driving-indonesia/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1651,7 +1651,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Operation Z-Day codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/operation-z-day/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/operation-z-day/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1667,7 +1667,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Realistic Ragdoll MMA codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/realistic-ragdoll-mma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/realistic-ragdoll-mma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1696,7 +1696,7 @@ Checked Dec 30, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Dragon Adventures codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/dragon-adventures/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/dragon-adventures/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1708,30 +1708,19 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ability Craft codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ability-craft/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ability-craft/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
-| Code | Reward |
-| --- | --- |
-| `HYPE26` | 5 Hype Packs (cosmetic animations and emotes) (Listed active by Beebom and games.gg (read Dec 25, 2026). We haven't redeemed it ourselves.) |
+No working codes yet. The page above lists where we looked.
 
 ### Doomsday Defense codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/doomsday-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/doomsday-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
-| Code | Reward |
-| --- | --- |
-| `ChristmasSoon!` | 8 Trait Rerolls, 8 Stat Cubes and 800 Gems (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
-| `PATCH` | 20 New York Coins, 20 Subway Coins, 20 Retro City Coins and 500 Gems (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
-| `NEWLOBBY` | 5 Trait Rerolls and 500 Gems (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
-| `AllAges` | 1,000 Gems and 10 Stat Cubes (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
-| `UpdateOne` | 12 Trait Rerolls and 500 Gems (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
-| `DoIwannaknow` | 5 Trait Rerolls and 20 Boss Rush Coins (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
-| `Release` | 15 Trait Rerolls and 1,000 Gems (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
-| `Doomsday` | 500 Gems (Listed as one of the Doomsday Defense codes by Pro Game Guides and MrGuider (read Dec 22, 2026). Not redeemed by us in game.) |
+No working codes yet. The page above lists where we looked.
 
 ### Fish for Secret Animals codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/fish-for-secret-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/fish-for-secret-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1758,7 +1747,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Basketball Legends codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/basketball-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/basketball-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1773,7 +1762,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### 100 Miles Down the River codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/100-miles-down-the-river/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/100-miles-down-the-river/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1784,7 +1773,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### My Anime Mine codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/my-anime-mine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/my-anime-mine/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1801,7 +1790,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Bubble Gum Simulator INFINITY codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/bubble-gum-simulator-infinity/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/bubble-gum-simulator-infinity/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1860,7 +1849,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Tiny Snipers codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tiny-snipers/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tiny-snipers/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1870,7 +1859,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### RUNAWAYS codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/runaways/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/runaways/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1888,7 +1877,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Tower Defense X: BETA codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-defense-x/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-defense-x/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1901,7 +1890,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ragdoll Playground codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ragdoll-playground/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ragdoll-playground/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1914,7 +1903,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Survive Your Ideas codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/survive-your-ideas/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/survive-your-ideas/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1923,7 +1912,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Bloodlines codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/bloodlines/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/bloodlines/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1935,7 +1924,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Cameraman Tower Defense codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/cameraman-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/cameraman-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1949,13 +1938,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Heroes Battlegrounds codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/heroes-battlegrounds/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/heroes-battlegrounds/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### My KPOP Shop codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/my-kpop-shop/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/my-kpop-shop/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -1968,7 +1957,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Anime Card Clash codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-card-clash/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-card-clash/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2004,7 +1993,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Mini War codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/mini-war/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/mini-war/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2012,16 +2001,15 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Asylum Life codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/asylum-life/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/asylum-life/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
-| `SNOWSNOWSNOW` | 3x EXP Booster (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `WHATASUNDAY` | 3x EXP Booster (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 
 ### Gakuran codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/gakuran/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/gakuran/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2043,7 +2031,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Rebirth Champions: Ultimate codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/rebirth-champions-ultimate/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/rebirth-champions-ultimate/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2070,16 +2058,13 @@ No working codes yet. The page above lists where we looked.
 
 ### SUPES codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/supes/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/supes/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
-| Code | Reward |
-| --- | --- |
-| `CHRISTMAS` | 2 Pure V Samples and 1 V Vial (likely, Roblox Den) (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `ROKA` | 5 Roakakas (likely, Roblox Den) (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
+No working codes yet. The page above lists where we looked.
 
 ### Garden Tower Defense codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/garden-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/garden-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2107,7 +2092,7 @@ No working codes yet. The page above lists where we looked.
 
 ### War Tycoon codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/war-tycoon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/war-tycoon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2117,7 +2102,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Gym Star Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/gym-star-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/gym-star-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2141,7 +2126,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Fake a Player codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/fake-a-player/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/fake-a-player/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2149,7 +2134,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Anime Champions X codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-champions-x/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-champions-x/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2158,7 +2143,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Wanted codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/wanted/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/wanted/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2172,7 +2157,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Sell Fries! codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/sell-fries/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/sell-fries/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2187,7 +2172,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Heavyweight Fishing codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/heavyweight-fishing/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/heavyweight-fishing/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2210,7 +2195,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Technical Ragdoll MMA codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/technical-ragdoll-mma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/technical-ragdoll-mma/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2218,13 +2203,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Kamehameha Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/kamehameha-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/kamehameha-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### PLS DONATE codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/pls-donate/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/pls-donate/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2239,7 +2224,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ball VS Ball codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ball-vs-ball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ball-vs-ball/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2257,7 +2242,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Volleyball: Spike Evolved codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/volleyball-spike-evolved/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/volleyball-spike-evolved/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2268,7 +2253,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Wild Horse Islands codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/wild-horse-islands/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/wild-horse-islands/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2289,7 +2274,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Depth Incremental codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/depth-incremental/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/depth-incremental/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2316,7 +2301,7 @@ Checked Nov 21, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Collect All Pets codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/collect-all-pets/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/collect-all-pets/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2342,7 +2327,6 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 | `ITSALWAYSADESERT` | a 1 Hour 2x Gold Boost (Listed active by Roblox Den, PocketTactics, PocketGamer, TheGamer and GameRant (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `Eleven += up` | x2 Shiny Boost (2hrs) (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
 | `STONEHENGE` | 2x Gold Boost (8 Hours) (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
-| `on the floor` | Double Metallic Luck (2 Hours) (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
 | `Fortune` | Double Gold Boost (2 Hours) (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
 | `AddThisStep` | 1 Hour Of 2x Gold Boost (Listed active by Roblox Den, Pocket Tactics, Beebom and PocketGamer (read Nov 27, 2026). Not redeemed by us in game.) |
 | `ThenAddThis` | 1 Hour Of 2x Gold Boost (Listed active by Roblox Den, Pocket Tactics, Beebom and PocketGamer (read Nov 27, 2026). Not redeemed by us in game.) |
@@ -2370,7 +2354,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### SQUARE UP codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/square-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/square-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2380,7 +2364,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Dragon Arena codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/dragon-arena/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/dragon-arena/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2390,18 +2374,15 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Be a Basketball Manager codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/be-a-basketball-manager/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/be-a-basketball-manager/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
 | `TIPOFF` | $10,000 + Basic Pack (Named in the game description; redeemed by us in game on Dec 29.) |
-| `BUZZERBEATER` | $5,000 + Basic Pack (Redeemed by us in game on Dec 29; active on Roblox Den.) |
-| `WELCOME` | $5,000 (Redeemed by us in game on Dec 29; active on Roblox Den.) |
-| `HOOPS` | $2,500 (Redeemed by us in game on Dec 29; active on Roblox Den.) |
 
 ### Do Not Stop codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/do-not-stop/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/do-not-stop/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2422,7 +2403,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Run a Restaurant codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/run-a-restaurant/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/run-a-restaurant/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2457,7 +2438,7 @@ Checked Dec 29, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Jujutsu: Zero codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-zero/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-zero/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2473,7 +2454,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Night Rider codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/night-rider/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/night-rider/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2488,7 +2469,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Pixel Blade codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/pixel-blade/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/pixel-blade/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2523,7 +2504,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Command An Army codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/command-an-army/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/command-an-army/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2539,7 +2520,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Your Bizarre Adventure codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/your-bizarre-adventure/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/your-bizarre-adventure/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -2551,7 +2532,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Tap Simulator REBORN codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tap-simulator-reborn/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tap-simulator-reborn/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2566,13 +2547,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### 30 Floors Up codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/30-floors-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/30-floors-up/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Defeat Anime RNG codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/defeat-anime-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/defeat-anime-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2593,9 +2574,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 | `upd18gold` | a 2 Gold Boost (3 Hours) (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `winter` | 1,000 Trait Shards (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `snowfall` | 150 Star Shards (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `upd14luck` | a Double Luck Boost (1 Hour) (Listed active by Roblox Den and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `upd14gold` | a Double Gold Boost (3 Hours) (Listed active by Roblox Den and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `slayer` | 150 Trait Shards (Listed active by Roblox Den and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `hashira` | 150 Trait Shards (Listed active by Roblox Den and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `sunbreathing` | 25 Star Shards (Listed active by Roblox Den and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `upd13luck` | a 2x Luck Boost (1 Hour) (Listed active by Roblox Den and PCGamesN (read Nov 24, 2026).) |
@@ -2606,7 +2585,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Sorcerer Tower Defense codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/sorcerer-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/sorcerer-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2620,7 +2599,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Taxi Boss codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/taxi-boss/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/taxi-boss/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2631,10 +2610,11 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### TR Legacy codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tr-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tr-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `JAWDROP130K` | EXP, 30,000 RM and 1,500 XP (Listed active by Roblox Den and PocketTactics (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `WOWZERS125K` | 60,000 RM and 1,500 XP (Listed active by Roblox Den, Bloxodes, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `CHRISTMASTRL` | 30,000 RM, 800 XP, and 1.5x Cash Boost (10 Minutes) (Listed active by Roblox Den, Bloxodes, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `MAMAMIA120K` | 30K Rm and 1K XP (Listed active by Roblox Den and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
@@ -2644,7 +2624,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Noob Incremental codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/noob-incremental/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/noob-incremental/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2686,7 +2666,7 @@ No working codes yet. The page above lists where we looked.
 
 ### +1 Venom Evolution codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/plus-1-venom-evolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/plus-1-venom-evolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -2698,7 +2678,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Anime Card Collection codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-card-collection/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-card-collection/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2792,7 +2772,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Catch a Monster codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/catch-a-monster/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/catch-a-monster/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2806,7 +2786,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Cave Casualties codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/cave-casualties/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/cave-casualties/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2830,7 +2810,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Vox Seas codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/vox-seas/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/vox-seas/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2842,7 +2822,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Peroxide codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/peroxide/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/peroxide/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2856,10 +2836,11 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Sakura Stand codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/sakura-stand/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/sakura-stand/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `SimpleToldMeToShutdown` | 1K Sould Candies (Listed active by Roblox Den and Bloxodes (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `NumberOne` | $2000 Cash (Listed active by Roblox Den and PocketGamer (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `BetterLateThanNever` | Free Rewards (Listed active by Roblox Den and PocketGamer (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `EndOfChrysalis` | Free Rewards (Listed active by Roblox Den and PocketGamer (read Dec 25, 2026). We haven't redeemed it ourselves.) |
@@ -2871,7 +2852,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Evermore High codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/evermore-high/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/evermore-high/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2882,7 +2863,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Tiny Skies codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tiny-skies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tiny-skies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2896,19 +2877,13 @@ No working codes yet. The page above lists where we looked.
 
 ### Survive a Million Villains codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/survive-a-million-villains/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/survive-a-million-villains/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
-| Code | Reward |
-| --- | --- |
-| `2000` | 3 Lucky Trait Rerolls, Gems and XP boost (Listed by both Roblox Den and games.gg (read Dec 24, 2026). Not redeemed by us. games.gg says the boost is 2x for one hour.) |
-| `1500CCU` | 3 Lucky Trait Rerolls (Listed by both Roblox Den and games.gg (read Dec 24, 2026). Not redeemed by us.) |
-| `1000members` | Gems, XP and Trait Luck boost (Listed by both Roblox Den and games.gg (read Dec 24, 2026). Not redeemed by us. games.gg says 2x boosts for one hour, including Summon Luck.) |
-| `Lucky` | 3 Lucky Spins (Listed by both Roblox Den and games.gg (read Dec 24, 2026). Not redeemed by us. Roblox Den also lists 3 Lucky Trait Rerolls.) |
-| `700Likes` | 1 Lucky Spin (Listed by both Roblox Den and games.gg (read Dec 24, 2026). Not redeemed by us. games.gg says 300 Gems if you cannot use Spins.) |
+No working codes yet. The page above lists where we looked.
 
 ### Southwest Florida codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/southwest-florida/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/southwest-florida/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2923,13 +2898,13 @@ No working codes yet. The page above lists where we looked.
 
 ### Spin and Hide codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/spin-and-hide/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/spin-and-hide/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Deep Fishing codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/deep-fishing/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/deep-fishing/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -2977,10 +2952,11 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### GloryBound codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/glorybound/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/glorybound/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `NEWYEAR2027` | 5 Lucky Spins (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `ARCANIST` | 5 Lucky Spins (Listed active by Roblox Den, Bloxodes, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `SEASON2` | 5 Lucky Spins (Listed active by Roblox Den, Bloxodes, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `DUNGEONS` | a Legendary Chest (Listed active by Roblox Den, Bloxodes, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
@@ -2993,10 +2969,11 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ishin codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ishin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ishin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `NEWYEARS` | Freebies (Listed active by Roblox Den and Bloxodes (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `ARCADE` | 95 Rerolls (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 30, 2026). We haven't redeemed it ourselves.) |
 | `FIGHTFIGHT` | 12,500 Yen (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 30, 2026). Requires: join the developer's Roblox group. We haven't redeemed it ourselves.) |
 | `HAPPYXMAS` | 50 Rerolls (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). Requires: join the official luure Roblox group. We haven't redeemed it ourselves.) |
@@ -3024,7 +3001,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Jujutsu Farm codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-farm/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-farm/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3048,10 +3025,11 @@ No working codes yet. The page above lists where we looked.
 
 ### Pixel Z codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/pixel-z/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/pixel-z/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `HappyNewYear` | 4 Packs (Listed active by Roblox Den and Bloxodes (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `seasonsgreetings` | 1 Pack (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `SRRYRESTART` | 1 Pack (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `50KLIKES` | 3 Packs (Listed active by Roblox Den, Bloxodes, PCGamesN, PocketTactics and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
@@ -3064,7 +3042,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Clover Retribution codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/clover-retribution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/clover-retribution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3082,15 +3060,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### A Bizarre Run codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/a-bizarre-run/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/a-bizarre-run/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
 | `UPDATE7` | 1 Shiny Arrow, 1 Rokakaka, 1 Heavenly Arrow, and $3,000 (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `MERRYCHRISTMAS` | 2,500 Candy Canes, 2 Heavenly Arrows, 2 Rokakaka, and $5,000 (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `150KINTERESTED2` | 1 Shiny Arrow (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `UPDATE6` | the Shiny Arrow, the Roka, the Heavenly Arrow, and 3,000 Cash. Reach stage 2 in 3 races to redeem this code (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `SORRYFORCODEDELAY` | 2 Arrows and 2 Roka. Reach stage 2 in 3 races to redeem this code (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `150KINTERESTED` | 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, and $3,000 Cash (Listed active by Roblox Den, Bloxodes, Beebom and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `SUNDAYUPDATE` | Free Rewards (Listed active by Roblox Den, Bloxodes, Beebom and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `SIXPISTOLS` | Free Rewards (Listed active by Roblox Den, Bloxodes, Beebom and PocketTactics (read Dec 27, 2026). We haven't redeemed it ourselves.) |
@@ -3098,14 +3074,11 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Be a Soccer Legend codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/be-a-soccer-legend/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/be-a-soccer-legend/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
-| `Update1` | 10 Gems (Listed active by Roblox Den and Bloxodes (added Nov 16). We haven't redeemed it ourselves.) |
-| `ACCESSORIES` | 1 Legend Pack (Listed active by Roblox Den and Bloxodes (added Nov 16). We haven't redeemed it ourselves.) |
 | `RELEASE` | 500 Coins and 5 Gems (Listed active by Roblox Den, Bloxodes and GGRecon; also written in the game's Roblox description. We haven't redeemed it ourselves.) |
-| `Legend` | 500 Coins and 5 Gems (Listed active by Roblox Den, Bloxodes and GGRecon. Capital L. We haven't redeemed it ourselves.) |
 
 ### Pokemon Brick Bronze Rebirth codes
 
@@ -3133,19 +3106,13 @@ Checked Nov 30, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Parkour Fighting Game codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/parkour-fighting-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/parkour-fighting-game/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
-| Code | Reward |
-| --- | --- |
-| `2KLIKES` | 5 Rolls (Listed as one of the Parkour Fighting Game codes by Roblox Den and Pro Game Guides (read Dec 23, 2026). Not redeemed by us in game.) |
-| `1KLIKES` | 5 Rolls (Listed as one of the Parkour Fighting Game codes by Roblox Den and Pro Game Guides (read Dec 23, 2026). Not redeemed by us in game.) |
-| `THANKSFOR500LIKES` | 5 Rolls (Listed as one of the Parkour Fighting Game codes by Roblox Den and Pro Game Guides (read Dec 23, 2026). Not redeemed by us in game.) |
-| `PATCH` | 5 Rolls (Listed as one of the Parkour Fighting Game codes by Roblox Den and Pro Game Guides (read Dec 23, 2026). Not redeemed by us in game.) |
-| `RELEASE` | 10 Rolls (Listed as one of the Parkour Fighting Game codes by Roblox Den and Pro Game Guides (read Dec 23, 2026). Not redeemed by us in game.) |
+No working codes yet. The page above lists where we looked.
 
 ### Adventure Time RPG codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/adventure-time-rpg/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/adventure-time-rpg/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3154,7 +3121,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Throw a Friend for Monsters codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-a-friend-for-monsters/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-a-friend-for-monsters/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3194,19 +3161,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Magic School RP codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/magic-school-rp/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/magic-school-rp/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
-| Code | Reward |
-| --- | --- |
-| `10KLIKES` | Not stated (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `2MVISITS` | Not stated (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `4KCCU` | Not stated (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `DEMONKINREALM` | Not stated (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
-| `Likes5000` | 100 Rerolls and 1,000 Coins (Listed by GGRecon and Roblox Den (read Dec 23, 2026). GGRecon redeemed it in game on Dec 19. Not redeemed by us in game.) |
+No working codes yet. The page above lists where we looked.
 
 ### All Star Tower Defense codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/all-star-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/all-star-tower-defense/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3219,8 +3180,6 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 | `anniversarypreparation` | 4,000 Gems, 50 Stardust, and the Alucard (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `totallyinconspicuouscode` | 4,000 Gems and 50 Stardust (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `killorbekilled` | 4,000 Gems and 100 Stardust (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
-| `blazrsen` | 50 Stardust, 4,000 Gems, and One Cipher-G (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
-| `oopsiepoopsie` | 50 Stardusts and 4,000 Gems (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `soulworld` | 4,000 Gems and 100 Stardust. Requires 5 minutes of playtime (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `nobrandgirls` | 4,000 Gems and 100 Stardust. Requires 5 minutes of playtime (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `ReturnOfTheLobbies` | 4,000 Gems and 150 Stardust (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
@@ -3237,12 +3196,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 | `cosmicrebel` | 2,700 Gems and 170 Stardust. Requires a certain level to redeem (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `omgupdate2026` | 2,700 Gems and 170 Stardust. Requires a certain level to redeem (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `fordanielxd` | 67 Gems, 67 Stardust, and a Special Limited Unit. Requires a certain level to redeem (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
-| `game11` | 100 Stardust and 300 Gems (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
 | `ultramicro` | 100 Stardust and 300 Gems (Listed active by Roblox Den, Pocket Tactics, PCGamesN and PocketGamer (read Nov 28, 2026). Not redeemed by us in game.) |
-| `superluffysubcount` | Zorro (Mystical) (Listed active by Roblox Den, Pocket Tactics and PCGamesN (read Nov 28, 2026). Not redeemed by us in game.) |
-| `superdaydaykid100ksubs` | 220 Stardust and 9,000 Gems (Listed active by Roblox Den, Pocket Tactics and PCGamesN (read Nov 28, 2026). Not redeemed by us in game.) |
-| `omgupdate2024` | 250 Stardust and 9,000 Gems (Listed active by Roblox Den, Pocket Tactics and PCGamesN (read Nov 28, 2026). Not redeemed by us in game.) |
-| `sbrupdate` | 240 Stardust and 9,000 Gems (Listed active by Roblox Den, Pocket Tactics and PCGamesN (read Nov 28, 2026). Not redeemed by us in game.) |
 
 ### Malam Bersama Kaka codes
 
@@ -3258,7 +3212,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Survive a Million Monkeys codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/survive-a-million-monkeys/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/survive-a-million-monkeys/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3273,7 +3227,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Drink the Ocean codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/drink-the-ocean/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/drink-the-ocean/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3285,11 +3239,10 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Rogue Demon codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/rogue-demon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/rogue-demon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
-| `INFINITYSOON` | 100 Rogue Coins (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 1, 2027). We haven't redeemed it ourselves.) |
 | `TWENTY27` | 198 Rogue Coins (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 30, 2026). We haven't redeemed it ourselves.) |
 | `WINT3R` | 201 Rogue Coins (Listed active by Roblox Den and PocketGamer (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `350KLIKES` | 213 Rogue Coins (Listed active by Roblox Den, Pocket Tactics and PocketGamer (read Nov 27, 2026). Not redeemed by us in game.) |
@@ -3302,10 +3255,11 @@ No working codes yet. The page above lists where we looked.
 
 ### Throw Food For Baddies codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-food-for-baddies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-food-for-baddies/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `NEWYEAR2027` | 2 Christmas Eggs and 2 Christmas Eggs (Listed active by Roblox Den and Bloxodes (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `plsegg` | 2 Christmas Egg (Listed active by Roblox Den and Bloxodes (read Dec 30, 2026). We haven't redeemed it ourselves.) |
 | `Christmaspt2` | 2 Lucky Throws (Listed active by Roblox Den and PCGamesN (read Dec 25, 2026). We haven't redeemed it ourselves.) |
 | `4KDISCORD` | 1 Secret Egg (Listed active by Roblox Den and PCGamesN (read Dec 25, 2026). We haven't redeemed it ourselves.) |
@@ -3315,13 +3269,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Build A Racetrack codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-a-racetrack/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/build-a-racetrack/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Primal Pursuit codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/primal-pursuit/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/primal-pursuit/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3340,7 +3294,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Ant Evolution codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ant-evolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ant-evolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3364,7 +3318,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Tower Heroes codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-heroes/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tower-heroes/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3402,7 +3356,7 @@ No working codes yet. The page above lists where we looked.
 
 ### RO-CAM codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ro-cam/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ro-cam/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3433,7 +3387,7 @@ Checked Dec 13, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Moto Empire codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/moto-empire/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/moto-empire/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3444,13 +3398,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### SF BIKE codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/sf-bike/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/sf-bike/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### The Ditch Hotel codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/the-ditch-hotel/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/the-ditch-hotel/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3459,14 +3413,13 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Kaizen codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/kaizen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/kaizen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
 | `TojiAwakens!` | Rewards (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `KaizenQuality!` | Free Rewards (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `HALLOWEEN2` | 8 Lucky Clan Spins and 10 Binding Vow Spins (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
-| `DELAYZEN` | 5 Cursed Coins (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
 | `GetoRaid` | 8 Lucky Clan Spins and 8 Binding Vow Spins (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
 | `TodoDely` | 6 Lucky Clan Spins and 6 Binding Vows (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
 | `TodoUpd!` | 10 Lucky Clan Spins and 10 Binding Vows (Listed active by Roblox Den and Beebom (read Nov 27, 2026). Not redeemed by us in game.) |
@@ -3474,7 +3427,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Anime Dice codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-dice/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-dice/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3505,7 +3458,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Wake Up An Animal codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/wake-up-an-animal/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/wake-up-an-animal/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3514,7 +3467,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Raise The Biggest Family codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/raise-the-biggest-family/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/raise-the-biggest-family/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3524,7 +3477,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Betta Fish Tycoon codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/betta-fish-tycoon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/betta-fish-tycoon/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -3536,7 +3489,7 @@ No working codes yet. The page above lists where we looked.
 
 ### +1 Loot To Forge codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/loot-to-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/loot-to-forge/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3546,7 +3499,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Doodle World codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/doodle-world/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/doodle-world/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3593,7 +3546,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Anime Astral Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-astral-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-astral-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3815,13 +3768,13 @@ No working codes yet. The page above lists where we looked.
 
 ### Jujutsu Legacy codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/jujutsu-legacy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### CYBERPSYCHOSIS codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/cyberpsychosis/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/cyberpsychosis/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3842,13 +3795,13 @@ No working codes yet. The page above lists where we looked.
 
 ### Kaiju Paradise codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/kaiju-paradise/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/kaiju-paradise/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Defeat Ragdolls for Powers! codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/defeat-ragdolls-for-powers/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/defeat-ragdolls-for-powers/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3871,7 +3824,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Throw a Seed codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-a-seed/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/throw-a-seed/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3890,7 +3843,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Jump for Cases codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/jump-for-cases/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/jump-for-cases/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3900,7 +3853,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Harpoon a Fish codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/harpoon-a-fish/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/harpoon-a-fish/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3927,7 +3880,7 @@ Checked Nov 30, 2026 · [How to redeem and expired codes](https://newgamescout.c
 
 ### Steal A Balut codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-a-balut/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-a-balut/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3952,7 +3905,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Vanguards codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/vanguards/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/vanguards/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -3969,7 +3922,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Steal a Superpower codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-a-superpower/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/steal-a-superpower/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4020,7 +3973,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Net a Fish! codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/net-a-fish/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/net-a-fish/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4052,10 +4005,11 @@ No working codes yet. The page above lists where we looked.
 
 ### Project Mirror Labyrinth codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/project-mirror-labyrinth/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/project-mirror-labyrinth/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `GNOMES` | 405 Fragments (Listed active by Roblox Den and Bloxodes (read Jan 2, 2027). Requires: join the Project Mirror Labyrinth Roblox group. We haven't redeemed it ourselves.) |
 | `GoobyWorldSweep` | 1,620 Fragments (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `Panic!AtTheLibrary` | 405 Fragments (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `gogcode` | 405 Fragments (Listed active by Roblox Den and Bloxodes (read Dec 27, 2026). We haven't redeemed it ourselves.) |
@@ -4077,7 +4031,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Shoot Arrows For Animals! codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/shoot-arrows-for-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/shoot-arrows-for-animals/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4118,7 +4072,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Ryujin codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/ryujin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/ryujin/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4131,7 +4085,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Onthel Purwodadi codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/onthel-purwodadi/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/onthel-purwodadi/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4140,7 +4094,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Beyond Nen codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/beyond-nen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/beyond-nen/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4166,7 +4120,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Tesla Roadster Chase codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/tesla-roadster-chase/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/tesla-roadster-chase/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4174,7 +4128,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Anime Breaker codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-breaker/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-breaker/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4312,7 +4266,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Archived codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/archived/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/archived/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4328,7 +4282,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Anime Zero codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-zero/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-zero/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4377,7 +4331,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Takraw Legends codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/takraw-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/takraw-legends/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -4395,7 +4349,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Barber Simulator codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/barber-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/barber-simulator/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4409,7 +4363,7 @@ No working codes yet. The page above lists where we looked.
 
 ### MALAM SAMA ATOK codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/malam-sama-atok/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/malam-sama-atok/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -4433,7 +4387,7 @@ No working codes yet. The page above lists where we looked.
 
 ### +1 Ghoul Evolution codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/1-ghoul-evolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/1-ghoul-evolution/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4452,7 +4406,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Run a Christmas Tree Lot codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/run-a-christmas-tree-lot/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/run-a-christmas-tree-lot/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4488,17 +4442,16 @@ No working codes yet. The page above lists where we looked.
 
 ### Conquer the Galaxy codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/conquer-the-galaxy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/conquer-the-galaxy/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
 ### Overflow codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/overflow/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/overflow/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
-| `GUILDDUELS` | 20 Style Rolls and 20 Passive Rolls (Listed active by Roblox Den and Beebom (read Dec 27, 2026). We haven't redeemed it ourselves.) |
 | `NORTHPOLE` | 25 Style Rerolls, 25 Passive Rolls, 25 Race Rerolls, 100 Snowflakes, and 30 Minutes of Double Mastery EXP (Listed active by Roblox Den and PCGamesN (read Dec 25, 2026). Requires: join the kyo squad Roblox group. We haven't redeemed it ourselves.) |
 | `VIBECODING` | 25 Style Rerolls, 25 Passive Rolls, 25 Race Rerolls, and 30 Minutes of Double Mastery EXP (Listed active by Roblox Den and PCGamesN (read Dec 25, 2026). Requires: join the kyo squad Roblox group. We haven't redeemed it ourselves.) |
 | `WELCOME` | 15 Face Rolls, 15 Eyes Rolls, 15 Passive Rolls, 15 Style Rolls, 15 Brow Rolls, 15 Eyeshape Rolls, 15 Mouth Rolls, 15 Outfit Rolls, 15 Hair Rolls, and 15 Race Rerolls (Listed active by Roblox Den and PCGamesN (read Dec 25, 2026). Requires: join the kyo squad Roblox group. We haven't redeemed it ourselves.) |
@@ -4518,7 +4471,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Catch A Pet And Ride It codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/catch-a-pet-and-ride-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/catch-a-pet-and-ride-it/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4529,7 +4482,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Paper To Plane codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/paper-to-plane/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/paper-to-plane/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4548,7 +4501,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Drone Defense 2 codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/drone-defense-2/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/drone-defense-2/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -4560,7 +4513,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Horse RNG codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/horse-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/horse-rng/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 No working codes yet. The page above lists where we looked.
 
@@ -4578,7 +4531,7 @@ No working codes yet. The page above lists where we looked.
 
 ### Break To Steal A Chicken codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/break-to-steal-a-chicken/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/break-to-steal-a-chicken/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4626,10 +4579,13 @@ No working codes yet. The page above lists where we looked.
 
 ### Anime Expeditions codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-expeditions/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/anime-expeditions/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
+| `winterishere` | 100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 2, 2027). We haven't redeemed it ourselves.) |
+| `letitsnow` | 100 Trait Crystals (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 2, 2027). We haven't redeemed it ourselves.) |
+| `staygoldsunshine` | 500 Snowflakes and 50 Trait Crystals (Listed active by Roblox Den, Bloxodes and Beebom (read Jan 2, 2027). We haven't redeemed it ourselves.) |
 | `animeexpectations` | 150 Trait Crystals, 25 Stat Locks, and 25 Stat Rerolls (Listed active by Roblox Den, Bloxodes and Beebom (read Dec 30, 2026). We haven't redeemed it ourselves.) |
 | `Winterbreak` | 150 Trait Crystals (Listed active by Roblox Den and Bloxodes (read Dec 26, 2026). We haven't redeemed it ourselves.) |
 | `happyhalloween` | 750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks (Listed active by Roblox Den and PCGamesN (read Dec 12, 2026). Not redeemed by us in game.) |
@@ -4638,7 +4594,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Cast a Magnet codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/cast-a-magnet/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/cast-a-magnet/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4646,7 +4602,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Shibuya codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/shibuya/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/shibuya/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
@@ -4660,7 +4616,7 @@ Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.co
 
 ### Pull a Dino codes
 
-Checked Jan 1, 2027 · [How to redeem and expired codes](https://newgamescout.com/pull-a-dino/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
+Checked Jan 2, 2027 · [How to redeem and expired codes](https://newgamescout.com/pull-a-dino/codes?utm_source=github&utm_medium=readme&utm_campaign=roblox-game-codes&utm_content=how-to-redeem-and-expired-codes)
 
 | Code | Reward |
 | --- | --- |
